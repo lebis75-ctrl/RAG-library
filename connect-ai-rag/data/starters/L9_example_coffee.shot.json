@@ -1,0 +1,97 @@
+{
+ "target": [
+  0,
+  0.02,
+  0.215
+ ],
+ "radius": 0.5,
+ "lens": 70,
+ "fstop": 8,
+ "floor_z": 0,
+ "exposure": 0.05,
+ "hdri_strength": 0.5,
+ "light": 0.8,
+ "stills": [
+  {
+   "name": "hero",
+   "az": -55,
+   "el": 13,
+   "dist": 4.35,
+   "focus": [
+    0,
+    -0.1,
+    0.25
+   ],
+   "flame": 1
+  },
+  {
+   "name": "front",
+   "az": -90,
+   "el": 8,
+   "dist": 4.06,
+   "focus": [
+    0,
+    -0.13,
+    0.25
+   ],
+   "flame": 1
+  },
+  {
+   "name": "detail",
+   "az": -72,
+   "el": 6,
+   "dist": 1.0,
+   "lens": 100,
+   "fstop": 5.6,
+   "target": [
+    0,
+    -0.13,
+    0.36
+   ],
+   "focus": [
+    0,
+    -0.135,
+    0.378
+   ],
+   "flame": 1
+  },
+  {
+   "name": "exploded",
+   "az": -45,
+   "el": 18,
+   "dist": 5.65,
+   "explode": 1,
+   "flame": 0
+  }
+ ],
+ "film": {
+  "seconds": 6,
+  "fps": 24,
+  "keys": [
+   {
+    "t": 0,
+    "az": -100,
+    "el": 6,
+    "dist": 3.92,
+    "explode": 0
+   },
+   {
+    "t": 2.5,
+    "az": -55,
+    "el": 13,
+    "dist": 4.35,
+    "explode": 0
+   },
+   {
+    "t": 6,
+    "az": -38,
+    "el": 18,
+    "dist": 5.8,
+    "explode": 1
+   }
+  ],
+  "ignite_t": 0.0,
+  "ignite_s": 0.01
+ },
+ "reference": "assets/references/vintage_electric_kettle.png"
+}

@@ -1,0 +1,18 @@
+[
+ {"q": "나무 바닥 재질", "kind": "material", "any": ["wood"]},
+ {"q": "녹슨 금속 재질", "kind": "material", "any": ["rust", "metal"]},
+ {"q": "노을 하늘 HDRI", "kind": "hdri", "any": ["sunset", "dusk", "sky"]},
+ {"q": "스튜디오 조명 환경광", "kind": "hdri", "any": ["studio"]},
+ {"q": "로봇 캐릭터 3D 모델", "kind": "model", "any": ["robot"]},
+ {"q": "우주선", "kind": "model", "any": ["spaceship", "ship", "rocket", "space"]},
+ {"q": "low poly tree", "kind": "model", "any": ["tree"]},
+ {"q": "brick wall texture", "kind": "material", "any": ["brick"]},
+ {"q": "중세 성", "kind": "model", "any": ["castle", "tower"]},
+ {"q": "커피 머신", "kind": "model", "any": ["coffee"]},
+ {"q": "크루아상 빵", "kind": "model", "any": ["croissant", "bread"]},
+ {"q": "의자 가구", "kind": "model", "any": ["chair"]},
+ {"q": "자동차 3D 모델", "kind": "model", "any": ["car", "vehicle", "truck", "taxi", "van"]},
+ {"q": "콘크리트 바닥 재질", "kind": "material", "any": ["concrete"]},
+ {"q": "모서리 괄호 리모션 컴포넌트", "kind": "code", "any": ["brackets"]},
+ {"q": "카메라 오빗 예제 영상", "kind": "example", "any": ["오빗", "orbit"]}
+]

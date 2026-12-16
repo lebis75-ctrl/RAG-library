@@ -1,0 +1,42 @@
+{
+  "name": "connect-ai-rag",
+  "version": "0.2.0",
+  "description": "RAG search AI agent of CONNECT AI LAB (비주얼 바이브코딩 10강): one local search over everything from lessons 1-9 and Jay's library (3D models, materials, HDRI, code-made examples, motion kit) with previews, a 3D star map, per-category packs (add-pack / pull, sha256 checked) and `use` that copies the real file with its credit. Word search with no install; meaning search (multilingual-e5-base via transformers.js) optional and local.",
+  "type": "module",
+  "bin": {
+    "connect-ai-rag": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "data",
+    "viewer",
+    "skill",
+    "tests",
+    "README.md",
+    "README.ko.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "eval": "node tests/eval.mjs"
+  },
+  "license": "MIT",
+  "author": "CONNECT AI LAB",
+  "keywords": [
+    "connect-ai",
+    "rag",
+    "search",
+    "motion graphics",
+    "three.js",
+    "blender",
+    "course",
+    "3d assets",
+    "library",
+    "map"
+  ]
+}

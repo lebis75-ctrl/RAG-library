@@ -1,0 +1,3359 @@
+{
+ "name": "FRAME-1 mirrorless camera (CONNECT AI LAB original design)",
+ "units": "metres",
+ "tolerance": 0.0015,
+ "materials": {
+  "chassis": {
+   "color": "#111214",
+   "metal": 0,
+   "rough": 0.22,
+   "kind": "paint",
+   "clearcoat": 0.35
+  },
+  "leather": {
+   "color": "#121315",
+   "metal": 0,
+   "rough": 0.62,
+   "kind": "leather",
+   "grain": 2.4
+  },
+  "chrome": {
+   "color": "#c9cdd3",
+   "metal": 1,
+   "rough": 0.12,
+   "kind": "spun"
+  },
+  "knurl": {
+   "color": "#9fa5ad",
+   "metal": 1,
+   "rough": 0.26,
+   "kind": "metal"
+  },
+  "gold": {
+   "color": "#E2A85A",
+   "metal": 1,
+   "rough": 0.22,
+   "kind": "anodized"
+  },
+  "rubber": {
+   "color": "#0b0c0d",
+   "metal": 0,
+   "rough": 0.82,
+   "kind": "rubber"
+  },
+  "glass": {
+   "color": "#eef3f6",
+   "metal": 0,
+   "rough": 0.005,
+   "kind": "glass",
+   "coating": true,
+   "ior": 1.6
+  },
+  "baffle": {
+   "color": "#050506",
+   "metal": 0,
+   "rough": 0.92,
+   "kind": "plastic"
+  },
+  "sensor": {
+   "color": "#28324a",
+   "metal": 0.85,
+   "rough": 0.06,
+   "kind": "metal"
+  },
+  "screen": {
+   "color": "#030405",
+   "metal": 0,
+   "rough": 0.04,
+   "kind": "screen"
+  },
+  "ui": {
+   "color": "#9cc8ef",
+   "metal": 0,
+   "rough": 0.5,
+   "emit": 0.9
+  },
+  "ui_gold": {
+   "color": "#D6892A",
+   "metal": 0,
+   "rough": 0.5,
+   "emit": 0.9
+  },
+  "mark": {
+   "color": "#ecebe6",
+   "metal": 0,
+   "rough": 0.45,
+   "kind": "paint"
+  },
+  "red": {
+   "color": "#c0322a",
+   "metal": 0,
+   "rough": 0.35,
+   "kind": "paint"
+  },
+  "lime": {
+   "color": "#B3ED38",
+   "metal": 0,
+   "rough": 0.4,
+   "emit": 2.0
+  }
+ },
+ "sections": [
+  {
+   "id": "body",
+   "label": "Body",
+   "color": "#17181b",
+   "envelope": {
+    "min": [
+     -0.079,
+     -0.046,
+     -0.045
+    ],
+    "max": [
+     0.079,
+     0.022,
+     0.031
+    ]
+   },
+   "explode": [
+    0,
+    0.03,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 28
+  },
+  {
+   "id": "top",
+   "label": "Top plate + dials",
+   "color": "#D6892A",
+   "envelope": {
+    "min": [
+     -0.068,
+     -0.047,
+     0.029
+    ],
+    "max": [
+     0.068,
+     0.029,
+     0.072
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 35
+  },
+  {
+   "id": "rear",
+   "label": "Screen + rear controls",
+   "color": "#4aa3d8",
+   "envelope": {
+    "min": [
+     -0.066,
+     0.02,
+     -0.04
+    ],
+    "max": [
+     0.066,
+     0.036,
+     0.07
+    ]
+   },
+   "explode": [
+    0,
+    0.06,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 42
+  },
+  {
+   "id": "lens",
+   "label": "Lens barrel",
+   "color": "#D6892A",
+   "envelope": {
+    "min": [
+     -0.043,
+     -0.1065,
+     -0.0425
+    ],
+    "max": [
+     0.031,
+     -0.021,
+     0.0345
+    ]
+   },
+   "explode": [
+    0,
+    -0.13,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 36
+  },
+  {
+   "id": "optics",
+   "label": "Glass elements",
+   "color": "#6aa7c9",
+   "envelope": {
+    "min": [
+     -0.035,
+     -0.1065,
+     -0.03
+    ],
+    "max": [
+     0.023,
+     -0.036,
+     0.022
+    ]
+   },
+   "explode": [
+    0,
+    -0.2,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 9
+  }
+ ],
+ "parts": [
+  {
+   "id": "shell",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    -0.007
+   ],
+   "mat": "chassis",
+   "size": [
+    0.134,
+    0.042,
+    0.074
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "leather_band",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    -0.012
+   ],
+   "mat": "leather",
+   "size": [
+    0.1346,
+    0.0426,
+    0.05
+   ],
+   "bevel": 0.004
+  },
+  {
+   "id": "bottom_plate",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    -0.041
+   ],
+   "mat": "chassis",
+   "size": [
+    0.134,
+    0.042,
+    0.006
+   ],
+   "bevel": 0.002
+  },
+  {
+   "id": "grip",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0.052,
+    -0.032,
+    -0.0075
+   ],
+   "mat": "leather",
+   "size": [
+    0.03,
+    0.024,
+    0.073
+   ],
+   "bevel": 0.011
+  },
+  {
+   "id": "port_door",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    -0.0668,
+    -0.004,
+    -0.012
+   ],
+   "mat": "rubber",
+   "size": [
+    0.0016,
+    0.026,
+    0.036
+   ],
+   "bevel": 0.0008
+  },
+  {
+   "id": "mount_ring",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0232,
+    -0.004
+   ],
+   "mat": "chrome",
+   "r": 0.0305,
+   "ri": 0.0237,
+   "h": 0.0035,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "mount_screw_1",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.0132,
+    -0.0252,
+    0.0152
+   ],
+   "mat": "knurl",
+   "r": 0.0014,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "mount_screw_2",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.0252,
+    -0.0252,
+    0.0152
+   ],
+   "mat": "knurl",
+   "r": 0.0014,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "mount_screw_3",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.0252,
+    -0.0252,
+    -0.0232
+   ],
+   "mat": "knurl",
+   "r": 0.0014,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "mount_screw_4",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.0132,
+    -0.0252,
+    -0.0232
+   ],
+   "mat": "knurl",
+   "r": 0.0014,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "bayonet_tab_1",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    -0.006,
+    -0.0222,
+    0.0175
+   ],
+   "mat": "chrome",
+   "size": [
+    0.011,
+    0.0018,
+    0.003
+   ],
+   "rot": [
+    0,
+    -180,
+    0
+   ]
+  },
+  {
+   "id": "bayonet_tab_2",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    -0.0246,
+    -0.0222,
+    -0.0148
+   ],
+   "mat": "chrome",
+   "size": [
+    0.011,
+    0.0018,
+    0.003
+   ],
+   "rot": [
+    0,
+    -300,
+    0
+   ]
+  },
+  {
+   "id": "bayonet_tab_3",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0.0126,
+    -0.0222,
+    -0.0148
+   ],
+   "mat": "chrome",
+   "size": [
+    0.011,
+    0.0018,
+    0.003
+   ],
+   "rot": [
+    0,
+    -420,
+    0
+   ]
+  },
+  {
+   "id": "sensor",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    -0.006,
+    0.0062,
+    -0.004
+   ],
+   "mat": "sensor",
+   "size": [
+    0.036,
+    0.001,
+    0.024
+   ],
+   "bevel": 0.0003
+  },
+  {
+   "id": "sensor_frame",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    0.0055,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.0234,
+   "ri": 0.021,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "mount_dot",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    -0.006,
+    -0.025,
+    0.0295
+   ],
+   "mat": "red",
+   "r": 0.0012
+  },
+  {
+   "id": "release_btn",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.03,
+    -0.0225,
+    -0.016
+   ],
+   "mat": "chrome",
+   "r": 0.0045,
+   "h": 0.003,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "af_lamp",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.04,
+    -0.0223,
+    0.02
+   ],
+   "mat": "glass",
+   "r": 0.0028,
+   "h": 0.0015,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "grip_led",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    0.058,
+    -0.044,
+    0.028
+   ],
+   "mat": "lime",
+   "r": 0.0011
+  },
+  {
+   "id": "name_plate",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    -0.044,
+    -0.0218,
+    0.021
+   ],
+   "mat": "gold",
+   "size": [
+    0.018,
+    0.0008,
+    0.0045
+   ],
+   "bevel": 0.0003
+  },
+  {
+   "id": "strap_lug_1",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.0682,
+    0.004,
+    0.024
+   ],
+   "mat": "chrome",
+   "r": 0.004,
+   "h": 0.004,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "strap_ring_1",
+   "section": "body",
+   "shape": "torus",
+   "pos": [
+    -0.0744,
+    0.004,
+    0.024
+   ],
+   "mat": "knurl",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "R": 0.0045,
+   "r": 0.0008,
+   "segs": 32
+  },
+  {
+   "id": "strap_lug_2",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.0682,
+    0.004,
+    0.024
+   ],
+   "mat": "chrome",
+   "r": 0.004,
+   "h": 0.004,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "strap_ring_2",
+   "section": "body",
+   "shape": "torus",
+   "pos": [
+    0.0744,
+    0.004,
+    0.024
+   ],
+   "mat": "knurl",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "R": 0.0045,
+   "r": 0.0008,
+   "segs": 32
+  },
+  {
+   "id": "base_screw_1",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.06,
+    -0.016,
+    -0.0442
+   ],
+   "mat": "knurl",
+   "r": 0.0016,
+   "h": 0.0006,
+   "segs": 12
+  },
+  {
+   "id": "base_screw_2",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.06,
+    -0.016,
+    -0.0442
+   ],
+   "mat": "knurl",
+   "r": 0.0016,
+   "h": 0.0006,
+   "segs": 12
+  },
+  {
+   "id": "base_screw_3",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.06,
+    0.016,
+    -0.0442
+   ],
+   "mat": "knurl",
+   "r": 0.0016,
+   "h": 0.0006,
+   "segs": 12
+  },
+  {
+   "id": "base_screw_4",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.06,
+    0.016,
+    -0.0442
+   ],
+   "mat": "knurl",
+   "r": 0.0016,
+   "h": 0.0006,
+   "segs": 12
+  },
+  {
+   "id": "top_plate",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    0.038
+   ],
+   "mat": "chassis",
+   "size": [
+    0.134,
+    0.042,
+    0.016
+   ],
+   "bevel": 0.004
+  },
+  {
+   "id": "evf_hump",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.001,
+    0.055
+   ],
+   "mat": "chassis",
+   "size": [
+    0.052,
+    0.044,
+    0.022
+   ],
+   "bevel": 0.008
+  },
+  {
+   "id": "hot_shoe",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.001,
+    0.0675
+   ],
+   "mat": "knurl",
+   "size": [
+    0.022,
+    0.02,
+    0.003
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "shoe_rail_1",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.0145,
+    0.001,
+    0.0692
+   ],
+   "mat": "chrome",
+   "size": [
+    0.002,
+    0.02,
+    0.0012
+   ]
+  },
+  {
+   "id": "shoe_rail_2",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0065,
+    0.001,
+    0.0692
+   ],
+   "mat": "chrome",
+   "size": [
+    0.002,
+    0.02,
+    0.0012
+   ]
+  },
+  {
+   "id": "mode_dial",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    -0.048,
+    0.002,
+    0.0515
+   ],
+   "mat": "knurl",
+   "r": 0.0135,
+   "h": 0.011,
+   "segs": 96,
+   "flutes": 48,
+   "flute_depth": 0.06,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "mode_dial_cap",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    -0.048,
+    0.002,
+    0.0575
+   ],
+   "mat": "chassis",
+   "r": 0.0118,
+   "h": 0.0012,
+   "segs": 64
+  },
+  {
+   "id": "mode_mark_1",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.048,
+    0.0105,
+    0.0583
+   ],
+   "mat": "gold",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    90.0
+   ]
+  },
+  {
+   "id": "mode_mark_2",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.054,
+    0.008,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    135.0
+   ]
+  },
+  {
+   "id": "mode_mark_3",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.0565,
+    0.002,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    180.0
+   ]
+  },
+  {
+   "id": "mode_mark_4",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.054,
+    -0.004,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    225.0
+   ]
+  },
+  {
+   "id": "mode_mark_5",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.048,
+    -0.0065,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    270.0
+   ]
+  },
+  {
+   "id": "mode_mark_6",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.042,
+    -0.004,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    315.0
+   ]
+  },
+  {
+   "id": "mode_mark_7",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.0395,
+    0.002,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    360.0
+   ]
+  },
+  {
+   "id": "mode_mark_8",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    -0.042,
+    0.008,
+    0.0583
+   ],
+   "mat": "mark",
+   "size": [
+    0.0035,
+    0.0007,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0,
+    405.0
+   ]
+  },
+  {
+   "id": "shutter_collar",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.05,
+    -0.03,
+    0.05
+   ],
+   "mat": "knurl",
+   "r": 0.0085,
+   "h": 0.004,
+   "segs": 96,
+   "flutes": 40,
+   "flute_depth": 0.06,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "shutter_btn",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.05,
+    -0.03,
+    0.0535
+   ],
+   "mat": "chrome",
+   "r": 0.0055,
+   "h": 0.003,
+   "segs": 48
+  },
+  {
+   "id": "shutter_ring",
+   "section": "top",
+   "shape": "torus",
+   "pos": [
+    0.05,
+    -0.03,
+    0.052
+   ],
+   "mat": "gold",
+   "R": 0.0071,
+   "r": 0.0006,
+   "segs": 48
+  },
+  {
+   "id": "front_dial",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.05,
+    -0.02,
+    0.046
+   ],
+   "mat": "knurl",
+   "r": 0.0072,
+   "h": 0.004,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 64,
+   "flutes": 32,
+   "flute_depth": 0.08,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "exp_dial",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.025,
+    0.004,
+    0.0515
+   ],
+   "mat": "knurl",
+   "r": 0.012,
+   "h": 0.009,
+   "segs": 96,
+   "flutes": 40,
+   "flute_depth": 0.05,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "exp_dial_cap",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.025,
+    0.004,
+    0.0565
+   ],
+   "mat": "chassis",
+   "r": 0.0105,
+   "h": 0.001,
+   "segs": 64
+  },
+  {
+   "id": "exp_mark_01",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0289,
+    -0.0028,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0022,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    -60.0
+   ]
+  },
+  {
+   "id": "exp_mark_02",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0302,
+    -0.0018,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    -48.0
+   ]
+  },
+  {
+   "id": "exp_mark_03",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0313,
+    -0.0006,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    -36.0
+   ]
+  },
+  {
+   "id": "exp_mark_04",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0321,
+    0.0008,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    -24.0
+   ]
+  },
+  {
+   "id": "exp_mark_05",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0326,
+    0.0024,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    -12.0
+   ]
+  },
+  {
+   "id": "exp_mark_06",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0328,
+    0.004,
+    0.0571
+   ],
+   "mat": "red",
+   "size": [
+    0.0022,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    0.0
+   ]
+  },
+  {
+   "id": "exp_mark_07",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0326,
+    0.0056,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    12.0
+   ]
+  },
+  {
+   "id": "exp_mark_08",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0321,
+    0.0072,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    24.0
+   ]
+  },
+  {
+   "id": "exp_mark_09",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0313,
+    0.0086,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    36.0
+   ]
+  },
+  {
+   "id": "exp_mark_10",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0302,
+    0.0098,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0014,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    48.0
+   ]
+  },
+  {
+   "id": "exp_mark_11",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.0289,
+    0.0108,
+    0.0571
+   ],
+   "mat": "mark",
+   "size": [
+    0.0022,
+    0.0005,
+    0.0003
+   ],
+   "rot": [
+    0,
+    0,
+    60.0
+   ]
+  },
+  {
+   "id": "rear_dial",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.056,
+    0.016,
+    0.0468
+   ],
+   "mat": "knurl",
+   "r": 0.008,
+   "h": 0.004,
+   "segs": 64,
+   "flutes": 32,
+   "flute_depth": 0.08,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "power_lever",
+   "section": "top",
+   "shape": "box",
+   "pos": [
+    0.037,
+    -0.012,
+    0.0475
+   ],
+   "mat": "chrome",
+   "size": [
+    0.012,
+    0.005,
+    0.003
+   ],
+   "bevel": 0.0008,
+   "rot": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "id": "rec_btn",
+   "section": "top",
+   "shape": "cyl",
+   "pos": [
+    0.04,
+    0.012,
+    0.0472
+   ],
+   "mat": "red",
+   "r": 0.0028,
+   "h": 0.0018,
+   "segs": 32
+  },
+  {
+   "id": "screen_bezel",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0228,
+    -0.006
+   ],
+   "mat": "rubber",
+   "size": [
+    0.082,
+    0.004,
+    0.058
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "screen_glass",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0248,
+    -0.006
+   ],
+   "mat": "screen",
+   "size": [
+    0.074,
+    0.0012,
+    0.05
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "ui_hist_1",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.044,
+    0.0255,
+    -0.0255
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.003
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_2",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0416,
+    0.0255,
+    -0.0245
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.005
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_3",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0392,
+    0.0255,
+    -0.023
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.008
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_4",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0368,
+    0.0255,
+    -0.0215
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.011
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_5",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0344,
+    0.0255,
+    -0.0225
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.009
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_6",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.032,
+    0.0255,
+    -0.024
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.006
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_7",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0296,
+    0.0255,
+    -0.0235
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.007
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_8",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0272,
+    0.0255,
+    -0.025
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.004
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_hist_9",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.0248,
+    0.0255,
+    -0.026
+   ],
+   "mat": "ui",
+   "size": [
+    0.0016,
+    0.0002,
+    0.002
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_1",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0255,
+    -0.006
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.016,
+    0.0002,
+    0.0005
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_2",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0255,
+    -0.006
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.0005,
+    0.0002,
+    0.012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_3",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0255,
+    0.0
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.016,
+    0.0002,
+    0.0005
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_4",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.012,
+    0.0255,
+    -0.012
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.016,
+    0.0002,
+    0.0005
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_5",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.0255,
+    -0.006
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.0005,
+    0.0002,
+    0.012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_focus_6",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.02,
+    0.0255,
+    -0.006
+   ],
+   "mat": "ui_gold",
+   "size": [
+    0.0005,
+    0.0002,
+    0.012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_status_1",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.042,
+    0.0255,
+    0.0155
+   ],
+   "mat": "ui",
+   "size": [
+    0.009,
+    0.0002,
+    0.0012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_status_2",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.026,
+    0.0255,
+    0.0155
+   ],
+   "mat": "ui",
+   "size": [
+    0.009,
+    0.0002,
+    0.0012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_status_3",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.01,
+    0.0255,
+    0.0155
+   ],
+   "mat": "ui",
+   "size": [
+    0.009,
+    0.0002,
+    0.0012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_status_4",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    0.006,
+    0.0255,
+    0.0155
+   ],
+   "mat": "ui",
+   "size": [
+    0.009,
+    0.0002,
+    0.0012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "ui_status_5",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    0.022,
+    0.0255,
+    0.0155
+   ],
+   "mat": "ui",
+   "size": [
+    0.009,
+    0.0002,
+    0.0012
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "screen_hinge",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    -0.012,
+    0.0232,
+    0.0245
+   ],
+   "mat": "chassis",
+   "r": 0.0024,
+   "h": 0.07,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "eyecup",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.0275,
+    0.053
+   ],
+   "mat": "rubber",
+   "size": [
+    0.04,
+    0.011,
+    0.026
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "eyepiece_glass",
+   "section": "rear",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.0292,
+    0.053
+   ],
+   "mat": "glass",
+   "size": [
+    0.03,
+    0.0012,
+    0.017
+   ]
+  },
+  {
+   "id": "dpad_ring",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.047,
+    0.0222,
+    -0.006
+   ],
+   "mat": "knurl",
+   "r": 0.011,
+   "h": 0.0022,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96,
+   "flutes": 40,
+   "flute_depth": 0.05,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "dpad_center",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.047,
+    0.0236,
+    -0.006
+   ],
+   "mat": "chassis",
+   "r": 0.0055,
+   "h": 0.0016,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "joystick_base",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.044,
+    0.0222,
+    0.018
+   ],
+   "mat": "rubber",
+   "r": 0.004,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "joystick",
+   "section": "rear",
+   "shape": "sphere",
+   "pos": [
+    0.044,
+    0.0242,
+    0.018
+   ],
+   "mat": "rubber",
+   "r": [
+    0.0034,
+    0.0024,
+    0.0034
+   ]
+  },
+  {
+   "id": "rear_btn_1",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.035,
+    0.0222,
+    -0.03
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_1",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.035,
+    0.0212,
+    -0.03
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_2",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.047,
+    0.0222,
+    -0.03
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_2",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.047,
+    0.0212,
+    -0.03
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_3",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.059,
+    0.0222,
+    -0.03
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_3",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.059,
+    0.0212,
+    -0.03
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_4",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.035,
+    0.0222,
+    0.03
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_4",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.035,
+    0.0212,
+    0.03
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_5",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.059,
+    0.0222,
+    0.03
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_5",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.059,
+    0.0212,
+    0.03
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_6",
+   "section": "rear",
+   "shape": "cyl",
+   "pos": [
+    0.059,
+    0.0222,
+    0.009
+   ],
+   "mat": "chassis",
+   "r": 0.0034,
+   "h": 0.002,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "rear_btn_ring_6",
+   "section": "rear",
+   "shape": "torus",
+   "pos": [
+    0.059,
+    0.0212,
+    0.009
+   ],
+   "mat": "knurl",
+   "R": 0.0036,
+   "r": 0.00045,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "card_light",
+   "section": "rear",
+   "shape": "sphere",
+   "pos": [
+    0.059,
+    0.0215,
+    -0.039
+   ],
+   "mat": "lime",
+   "r": 0.0009
+  },
+  {
+   "id": "lens_mount",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0275,
+    -0.004
+   ],
+   "mat": "chrome",
+   "r": 0.0295,
+   "ri": 0.021,
+   "h": 0.005,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "rear_barrel",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0365,
+    -0.004
+   ],
+   "mat": "chassis",
+   "r": 0.031,
+   "h": 0.013,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "aperture_ring",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0475,
+    -0.004
+   ],
+   "mat": "chassis",
+   "r": 0.0335,
+   "h": 0.009,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96,
+   "flutes": 72,
+   "flute_depth": 0.035,
+   "flute_style": "round"
+  },
+  {
+   "id": "ap_mark_1",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    0.0055,
+    -0.0475,
+    0.0277
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0028,
+    0.0004
+   ],
+   "rot": [
+    0,
+    20.0,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_2",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    0.0019,
+    -0.0475,
+    0.0288
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0018,
+    0.0004
+   ],
+   "rot": [
+    0,
+    13.5,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_3",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0019,
+    -0.0475,
+    0.0294
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0018,
+    0.0004
+   ],
+   "rot": [
+    0,
+    7.0,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_4",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0057,
+    -0.0475,
+    0.0297
+   ],
+   "mat": "gold",
+   "size": [
+    0.0006,
+    0.0028,
+    0.0004
+   ],
+   "rot": [
+    0,
+    0.5,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_5",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0095,
+    -0.0475,
+    0.0295
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0018,
+    0.0004
+   ],
+   "rot": [
+    0,
+    -6.0,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_6",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0133,
+    -0.0475,
+    0.0289
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0018,
+    0.0004
+   ],
+   "rot": [
+    0,
+    -12.5,
+    0
+   ]
+  },
+  {
+   "id": "ap_mark_7",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.017,
+    -0.0475,
+    0.0279
+   ],
+   "mat": "mark",
+   "size": [
+    0.0006,
+    0.0028,
+    0.0004
+   ],
+   "rot": [
+    0,
+    -19.0,
+    0
+   ]
+  },
+  {
+   "id": "focus_ring",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.066,
+    -0.004
+   ],
+   "mat": "rubber",
+   "r": 0.0365,
+   "h": 0.026,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 128,
+   "flutes": 56,
+   "flute_depth": 0.06,
+   "flute_style": "round"
+  },
+  {
+   "id": "gold_ring",
+   "section": "lens",
+   "shape": "torus",
+   "pos": [
+    -0.006,
+    -0.0802,
+    -0.004
+   ],
+   "mat": "gold",
+   "R": 0.0348,
+   "r": 0.0011,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "front_barrel",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0915,
+    -0.004
+   ],
+   "mat": "chassis",
+   "r": 0.0335,
+   "r2": 0.0348,
+   "h": 0.022,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "filter_thread",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.1035,
+    -0.004
+   ],
+   "mat": "chassis",
+   "r": 0.0346,
+   "ri": 0.0285,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 128
+  },
+  {
+   "id": "name_ring",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.1018,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.0284,
+   "ri": 0.0262,
+   "h": 0.0012,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "name_mark_01",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0107,
+    -0.1025,
+    0.0229
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -10.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_02",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0144,
+    -0.1025,
+    0.022
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -18.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_03",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.018,
+    -0.1025,
+    0.0205
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -26.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_04",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0213,
+    -0.1025,
+    0.0186
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -34.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_05",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0243,
+    -0.1025,
+    0.0163
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -42.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_06",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0269,
+    -0.1025,
+    0.0135
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -50.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_07",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0292,
+    -0.1025,
+    0.0105
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -58.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_08",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0309,
+    -0.1025,
+    0.0071
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -66.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_09",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0322,
+    -0.1025,
+    0.0035
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -74.0,
+    0
+   ]
+  },
+  {
+   "id": "name_mark_10",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.033,
+    -0.1025,
+    -0.0002
+   ],
+   "mat": "mark",
+   "size": [
+    0.0012,
+    0.0003,
+    0.0005
+   ],
+   "rot": [
+    0,
+    -82.0,
+    0
+   ]
+  },
+  {
+   "id": "baffle_tube",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.071,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.0262,
+   "ri": 0.0235,
+   "h": 0.06,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "iris_blade_1",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    0.0095,
+    -0.064,
+    -0.004
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -75.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_2",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    0.0059,
+    -0.064,
+    0.006
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -115.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_3",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0033,
+    -0.064,
+    0.0113
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -155.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_4",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0137,
+    -0.064,
+    0.0094
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -195.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_5",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0206,
+    -0.064,
+    0.0013
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -235.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_6",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0206,
+    -0.064,
+    -0.0093
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -275.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_7",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0138,
+    -0.064,
+    -0.0174
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -315.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_8",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    -0.0033,
+    -0.064,
+    -0.0193
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -355.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_blade_9",
+   "section": "lens",
+   "shape": "box",
+   "pos": [
+    0.0059,
+    -0.064,
+    -0.014
+   ],
+   "mat": "baffle",
+   "size": [
+    0.017,
+    0.0006,
+    0.008
+   ],
+   "rot": [
+    0,
+    -395.0,
+    0
+   ]
+  },
+  {
+   "id": "iris_ring",
+   "section": "lens",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.0645,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.0236,
+   "ri": 0.0195,
+   "h": 0.0015,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "front_element",
+   "section": "optics",
+   "shape": "lathe",
+   "pos": [
+    -0.006,
+    -0.0975,
+    -0.004
+   ],
+   "mat": "glass",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96,
+   "profile": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0262,
+     0
+    ],
+    [
+     0.0262,
+     0.0028
+    ],
+    [
+     0.021,
+     0.0056
+    ],
+    [
+     0.014,
+     0.0074
+    ],
+    [
+     0,
+     0.0084
+    ]
+   ]
+  },
+  {
+   "id": "element_2",
+   "section": "optics",
+   "shape": "lathe",
+   "pos": [
+    -0.006,
+    -0.085,
+    -0.004
+   ],
+   "mat": "glass",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     -0.005
+    ],
+    [
+     0.0126,
+     -0.0043
+    ],
+    [
+     0.021,
+     -0.00175
+    ],
+    [
+     0.021,
+     0.00175
+    ],
+    [
+     0.0126,
+     0.0043
+    ],
+    [
+     0,
+     0.005
+    ]
+   ]
+  },
+  {
+   "id": "element_2_cell",
+   "section": "optics",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.085,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.022500000000000003,
+   "ri": 0.020800000000000003,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "element_3",
+   "section": "optics",
+   "shape": "lathe",
+   "pos": [
+    -0.006,
+    -0.072,
+    -0.004
+   ],
+   "mat": "glass",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     -0.005
+    ],
+    [
+     0.011399999999999999,
+     -0.0043
+    ],
+    [
+     0.019,
+     -0.00175
+    ],
+    [
+     0.019,
+     0.00175
+    ],
+    [
+     0.011399999999999999,
+     0.0043
+    ],
+    [
+     0,
+     0.005
+    ]
+   ]
+  },
+  {
+   "id": "element_3_cell",
+   "section": "optics",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.072,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.0205,
+   "ri": 0.0188,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "element_4",
+   "section": "optics",
+   "shape": "lathe",
+   "pos": [
+    -0.006,
+    -0.053,
+    -0.004
+   ],
+   "mat": "glass",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     -0.005
+    ],
+    [
+     0.0102,
+     -0.0043
+    ],
+    [
+     0.017,
+     -0.00175
+    ],
+    [
+     0.017,
+     0.00175
+    ],
+    [
+     0.0102,
+     0.0043
+    ],
+    [
+     0,
+     0.005
+    ]
+   ]
+  },
+  {
+   "id": "element_4_cell",
+   "section": "optics",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.053,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.018500000000000003,
+   "ri": 0.016800000000000002,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "element_5",
+   "section": "optics",
+   "shape": "lathe",
+   "pos": [
+    -0.006,
+    -0.041,
+    -0.004
+   ],
+   "mat": "glass",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     -0.005
+    ],
+    [
+     0.0099,
+     -0.0043
+    ],
+    [
+     0.0165,
+     -0.00175
+    ],
+    [
+     0.0165,
+     0.00175
+    ],
+    [
+     0.0099,
+     0.0043
+    ],
+    [
+     0,
+     0.005
+    ]
+   ]
+  },
+  {
+   "id": "element_5_cell",
+   "section": "optics",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.041,
+    -0.004
+   ],
+   "mat": "baffle",
+   "r": 0.018000000000000002,
+   "ri": 0.016300000000000002,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  }
+ ],
+ "interfaces": [],
+ "allow_overlap": [
+  [
+   "body",
+   "top"
+  ],
+  [
+   "body",
+   "rear"
+  ],
+  [
+   "body",
+   "lens"
+  ],
+  [
+   "body",
+   "optics"
+  ],
+  [
+   "top",
+   "rear"
+  ],
+  [
+   "top",
+   "lens"
+  ],
+  [
+   "top",
+   "optics"
+  ],
+  [
+   "rear",
+   "lens"
+  ],
+  [
+   "rear",
+   "optics"
+  ],
+  [
+   "lens",
+   "optics"
+  ]
+ ],
+ "cuts": [
+  {
+   "target": "shell",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.01,
+    -0.004
+   ],
+   "r": 0.0235,
+   "h": 0.03,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "target": "leather_band",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    -0.01,
+    -0.004
+   ],
+   "r": 0.0235,
+   "h": 0.03,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "target": "shell",
+   "shape": "box",
+   "pos": [
+    -0.0675,
+    -0.004,
+    -0.012
+   ],
+   "size": [
+    0.004,
+    0.03,
+    0.04
+   ]
+  },
+  {
+   "target": "bottom_plate",
+   "shape": "box",
+   "pos": [
+    0.03,
+    0,
+    -0.0442
+   ],
+   "size": [
+    0.05,
+    0.03,
+    0.0012
+   ]
+  },
+  {
+   "target": "bottom_plate",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    0,
+    -0.0445
+   ],
+   "r": 0.0035,
+   "h": 0.004,
+   "segs": 24
+  },
+  {
+   "target": "evf_hump",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    -0.0215,
+    0.055
+   ],
+   "size": [
+    0.04,
+    0.004,
+    0.0008
+   ]
+  },
+  {
+   "target": "hot_shoe",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.001,
+    0.0688
+   ],
+   "size": [
+    0.018,
+    0.022,
+    0.0014
+   ]
+  },
+  {
+   "target": "eyecup",
+   "shape": "box",
+   "pos": [
+    -0.004,
+    0.0332,
+    0.053
+   ],
+   "size": [
+    0.03,
+    0.008,
+    0.017
+   ]
+  }
+ ],
+ "bounds": {
+  "min": [
+   -0.079,
+   -0.1065,
+   -0.045
+  ],
+  "max": [
+   0.079,
+   0.036,
+   0.072
+  ]
+ }
+}

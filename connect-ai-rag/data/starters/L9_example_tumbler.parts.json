@@ -1,0 +1,669 @@
+{
+ "name": "Tumbler, detail version (my own product, practice 9)",
+ "units": "metres",
+ "tolerance": 0.002,
+ "materials": {
+  "powder": {
+   "color": "#34503f",
+   "metal": 0,
+   "rough": 0.55,
+   "kind": "satin",
+   "spec": 0.3
+  },
+  "steel": {
+   "color": "#c8ccd2",
+   "metal": 1,
+   "rough": 0.26,
+   "kind": "spun"
+  },
+  "black": {
+   "color": "#121316",
+   "metal": 0,
+   "rough": 0.3,
+   "kind": "plastic"
+  },
+  "rubber": {
+   "color": "#101113",
+   "metal": 0,
+   "rough": 0.85,
+   "kind": "rubber"
+  },
+  "gold": {
+   "color": "#E2A85A",
+   "metal": 1,
+   "rough": 0.22,
+   "kind": "anodized"
+  },
+  "tritan": {
+   "color": "#e6f5c8",
+   "metal": 0,
+   "rough": 0.05,
+   "kind": "glass",
+   "ior": 1.5
+  },
+  "silicone": {
+   "color": "#7fae22",
+   "metal": 0,
+   "rough": 0.7,
+   "kind": "rubber",
+   "spec": 0.25
+  }
+ },
+ "sections": [
+  {
+   "id": "cup",
+   "label": "Cup",
+   "color": "#7d9f8a",
+   "envelope": {
+    "min": [
+     -0.046,
+     -0.046,
+     0
+    ],
+    "max": [
+     0.046,
+     0.046,
+     0.166
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    -0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 8
+  },
+  {
+   "id": "lid",
+   "label": "Lid",
+   "color": "#121316",
+   "envelope": {
+    "min": [
+     -0.047,
+     -0.047,
+     0.145
+    ],
+    "max": [
+     0.047,
+     0.047,
+     0.19
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.07
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 6
+  },
+  {
+   "id": "straw",
+   "label": "Straw",
+   "color": "#b3ed38",
+   "envelope": {
+    "min": [
+     -0.012,
+     -0.012,
+     0.02
+    ],
+    "max": [
+     0.028,
+     0.012,
+     0.262
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.09
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 3
+  }
+ ],
+ "parts": [
+  {
+   "id": "body_outer",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0,
+    0,
+    0.0015
+   ],
+   "mat": "powder",
+   "segs": 128,
+   "profile": [
+    [
+     0,
+     0.004
+    ],
+    [
+     0.029,
+     0.004
+    ],
+    [
+     0.031,
+     0
+    ],
+    [
+     0.0372,
+     0
+    ],
+    [
+     0.0402,
+     0.005
+    ],
+    [
+     0.0416,
+     0.02
+    ],
+    [
+     0.0428,
+     0.1465
+    ],
+    [
+     0.0412,
+     0.1465
+    ],
+    [
+     0.04,
+     0.02
+    ],
+    [
+     0,
+     0.016
+    ]
+   ]
+  },
+  {
+   "id": "gold_inlay",
+   "section": "cup",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.0835
+   ],
+   "mat": "gold",
+   "R": 0.0425,
+   "r": 0.00115,
+   "segs": 128
+  },
+  {
+   "id": "liner",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0,
+    0,
+    0.0015
+   ],
+   "mat": "steel",
+   "segs": 128,
+   "profile": [
+    [
+     0,
+     0.018
+    ],
+    [
+     0.0352,
+     0.018
+    ],
+    [
+     0.0372,
+     0.022
+    ],
+    [
+     0.0386,
+     0.1455
+    ],
+    [
+     0.0392,
+     0.1475
+    ],
+    [
+     0.0384,
+     0.1475
+    ],
+    [
+     0.0378,
+     0.146
+    ],
+    [
+     0.0364,
+     0.023
+    ],
+    [
+     0.0345,
+     0.02
+    ],
+    [
+     0,
+     0.02
+    ]
+   ]
+  },
+  {
+   "id": "neck",
+   "section": "cup",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.1555
+   ],
+   "mat": "steel",
+   "r": 0.0406,
+   "ri": 0.0384,
+   "h": 0.015,
+   "segs": 128
+  },
+  {
+   "id": "thread_1",
+   "section": "cup",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.151
+   ],
+   "mat": "steel",
+   "R": 0.0407,
+   "r": 0.0006,
+   "segs": 96
+  },
+  {
+   "id": "thread_2",
+   "section": "cup",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.1552
+   ],
+   "mat": "steel",
+   "R": 0.0407,
+   "r": 0.0006,
+   "segs": 96
+  },
+  {
+   "id": "thread_3",
+   "section": "cup",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.1594
+   ],
+   "mat": "steel",
+   "R": 0.0407,
+   "r": 0.0006,
+   "segs": 96
+  },
+  {
+   "id": "base_pad",
+   "section": "cup",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.0008
+   ],
+   "mat": "rubber",
+   "r": 0.033,
+   "ri": 0.024,
+   "h": 0.0015,
+   "segs": 96
+  },
+  {
+   "id": "collar",
+   "section": "lid",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.158
+   ],
+   "mat": "steel",
+   "r": 0.0448,
+   "ri": 0.0408,
+   "h": 0.018,
+   "segs": 192,
+   "flutes": 90,
+   "flute_depth": 0.04,
+   "flute_style": "knurl"
+  },
+  {
+   "id": "collar_top",
+   "section": "lid",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.167
+   ],
+   "mat": "steel",
+   "R": 0.0428,
+   "r": 0.0014,
+   "segs": 128
+  },
+  {
+   "id": "gasket",
+   "section": "lid",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.1505
+   ],
+   "mat": "rubber",
+   "R": 0.0396,
+   "r": 0.0015,
+   "segs": 96
+  },
+  {
+   "id": "dome",
+   "section": "lid",
+   "shape": "lathe",
+   "pos": [
+    0,
+    0,
+    0.167
+   ],
+   "mat": "black",
+   "segs": 128,
+   "profile": [
+    [
+     0.043,
+     0
+    ],
+    [
+     0.043,
+     0.0015
+    ],
+    [
+     0.0405,
+     0.006
+    ],
+    [
+     0.032,
+     0.0125
+    ],
+    [
+     0.018,
+     0.0168
+    ],
+    [
+     0,
+     0.0178
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "grommet",
+   "section": "lid",
+   "shape": "cyl",
+   "pos": [
+    0.012,
+    0,
+    0.1835
+   ],
+   "mat": "rubber",
+   "r": 0.0086,
+   "ri": 0.0052,
+   "h": 0.004,
+   "segs": 48
+  },
+  {
+   "id": "slider",
+   "section": "lid",
+   "shape": "box",
+   "pos": [
+    -0.024,
+    0,
+    0.1805
+   ],
+   "mat": "steel",
+   "size": [
+    0.012,
+    0.009,
+    0.0024
+   ],
+   "bevel": 0.0008,
+   "rot": [
+    0,
+    -22,
+    0
+   ]
+  },
+  {
+   "id": "straw_tube",
+   "section": "straw",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "tritan",
+   "r": 0.0048,
+   "segs": 32,
+   "smooth": 1,
+   "points": [
+    [
+     0.012,
+     0,
+     0.022
+    ],
+    [
+     0.012,
+     0,
+     0.12
+    ],
+    [
+     0.012,
+     0,
+     0.215
+    ],
+    [
+     0.014,
+     0,
+     0.232
+    ],
+    [
+     0.02,
+     0,
+     0.246
+    ]
+   ]
+  },
+  {
+   "id": "straw_tip",
+   "section": "straw",
+   "shape": "cyl",
+   "pos": [
+    0.0218,
+    0,
+    0.2495
+   ],
+   "mat": "silicone",
+   "r": 0.0058,
+   "h": 0.012,
+   "rot": [
+    0,
+    34,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "straw_stop",
+   "section": "straw",
+   "shape": "torus",
+   "pos": [
+    0.012,
+    0,
+    0.1905
+   ],
+   "mat": "silicone",
+   "R": 0.0052,
+   "r": 0.0012,
+   "segs": 48
+  }
+ ],
+ "interfaces": [],
+ "allow_overlap": [
+  [
+   "cup",
+   "lid"
+  ],
+  [
+   "cup",
+   "straw"
+  ],
+  [
+   "lid",
+   "straw"
+  ]
+ ],
+ "cuts": [
+  {
+   "target": "body_outer",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.0835
+   ],
+   "r": 0.046,
+   "ri": 0.0424,
+   "h": 0.0028,
+   "segs": 128
+  },
+  {
+   "target": "body_outer",
+   "shape": "box",
+   "pos": [
+    -0.009,
+    -0.0428,
+    0.0535
+   ],
+   "size": [
+    0.0016,
+    0.0012,
+    0.0075
+   ]
+  },
+  {
+   "target": "body_outer",
+   "shape": "box",
+   "pos": [
+    -0.005,
+    -0.0428,
+    0.0535
+   ],
+   "size": [
+    0.0016,
+    0.0012,
+    0.0075
+   ]
+  },
+  {
+   "target": "body_outer",
+   "shape": "box",
+   "pos": [
+    -0.001,
+    -0.0428,
+    0.0535
+   ],
+   "size": [
+    0.0016,
+    0.0012,
+    0.0075
+   ]
+  },
+  {
+   "target": "body_outer",
+   "shape": "box",
+   "pos": [
+    0.004,
+    -0.0428,
+    0.0535
+   ],
+   "size": [
+    0.005,
+    0.0012,
+    0.0016
+   ]
+  },
+  {
+   "target": "body_outer",
+   "shape": "box",
+   "pos": [
+    0.0095,
+    -0.0428,
+    0.0535
+   ],
+   "size": [
+    0.0016,
+    0.0012,
+    0.0075
+   ]
+  },
+  {
+   "target": "dome",
+   "shape": "cyl",
+   "pos": [
+    0.012,
+    0,
+    0.179
+   ],
+   "r": 0.0056,
+   "h": 0.03,
+   "segs": 48
+  },
+  {
+   "target": "dome",
+   "shape": "cyl",
+   "pos": [
+    -0.006,
+    0.021,
+    0.179
+   ],
+   "r": 0.0016,
+   "h": 0.03,
+   "segs": 24
+  }
+ ],
+ "bounds": {
+  "min": [
+   -0.047,
+   -0.047,
+   0
+  ],
+  "max": [
+   0.047,
+   0.047,
+   0.262
+  ]
+ }
+}

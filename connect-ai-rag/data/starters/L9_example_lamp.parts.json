@@ -1,0 +1,250 @@
+{
+ "name": "Desk lamp (first example, written by hand)",
+ "units": "metres",
+ "tolerance": 0.003,
+ "materials": {
+  "black": {
+   "color": "#17191d",
+   "metal": 0.3,
+   "rough": 0.4,
+   "kind": "paint"
+  },
+  "gold": {
+   "color": "#D6892A",
+   "metal": 1,
+   "rough": 0.25,
+   "kind": "spun"
+  },
+  "bulb": {
+   "color": "#fff1c9",
+   "metal": 0,
+   "rough": 0.3,
+   "emit": 4
+  }
+ },
+ "sections": [
+  {
+   "id": "base",
+   "label": "Base",
+   "color": "#17191d",
+   "envelope": {
+    "min": [
+     -0.1,
+     -0.1,
+     0
+    ],
+    "max": [
+     0.1,
+     0.1,
+     0.03
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    -0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 2
+  },
+  {
+   "id": "arm",
+   "label": "Arm",
+   "color": "#D6892A",
+   "envelope": {
+    "min": [
+     -0.02,
+     -0.02,
+     0.03
+    ],
+    "max": [
+     0.3,
+     0.02,
+     0.4
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 3
+  },
+  {
+   "id": "head",
+   "label": "Head",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     0.2,
+     -0.08,
+     0.29
+    ],
+    "max": [
+     0.4,
+     0.08,
+     0.45
+    ]
+   },
+   "explode": [
+    0.1,
+    0,
+    0.1
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 2
+  }
+ ],
+ "interfaces": [
+  {
+   "a": "base",
+   "b": "arm",
+   "axis": "z"
+  }
+ ],
+ "allow_overlap": [
+  [
+   "arm",
+   "head"
+  ]
+ ],
+ "parts": [
+  {
+   "id": "base_disc",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.01
+   ],
+   "mat": "black",
+   "r": 0.1,
+   "h": 0.02,
+   "segs": 64
+  },
+  {
+   "id": "base_ring",
+   "section": "base",
+   "shape": "torus",
+   "pos": [
+    0,
+    0,
+    0.025
+   ],
+   "mat": "gold",
+   "R": 0.07,
+   "r": 0.004,
+   "segs": 64
+  },
+  {
+   "id": "pole",
+   "section": "arm",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "mat": "gold",
+   "r": 0.012,
+   "h": 0.26,
+   "segs": 32
+  },
+  {
+   "id": "elbow",
+   "section": "arm",
+   "shape": "sphere",
+   "pos": [
+    0,
+    0,
+    0.29
+   ],
+   "mat": "black",
+   "r": 0.02
+  },
+  {
+   "id": "reach",
+   "section": "arm",
+   "shape": "cyl",
+   "pos": [
+    0.15,
+    0,
+    0.33
+   ],
+   "mat": "gold",
+   "r": 0.01,
+   "h": 0.31,
+   "rot": [
+    0,
+    75,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "shade",
+   "section": "head",
+   "shape": "lathe",
+   "pos": [
+    0.3,
+    0,
+    0.37
+   ],
+   "mat": "black",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 64,
+   "profile": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.03,
+     0.0
+    ],
+    [
+     0.08,
+     -0.07
+    ],
+    [
+     0.075,
+     -0.075
+    ],
+    [
+     0.0,
+     -0.01
+    ]
+   ]
+  },
+  {
+   "id": "bulb",
+   "section": "head",
+   "shape": "sphere",
+   "pos": [
+    0.3,
+    0,
+    0.345
+   ],
+   "mat": "bulb",
+   "r": 0.022
+  }
+ ]
+}

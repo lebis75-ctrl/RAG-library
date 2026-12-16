@@ -1,0 +1,3229 @@
+{
+ "name": "BREW-1 espresso machine (CONNECT AI LAB original design)",
+ "units": "metres",
+ "tolerance": 0.002,
+ "materials": {
+  "steel": {
+   "color": "#c3c8cf",
+   "metal": 1,
+   "rough": 0.2,
+   "kind": "metal"
+  },
+  "chrome": {
+   "color": "#d9dde2",
+   "metal": 1,
+   "rough": 0.07,
+   "kind": "chrome"
+  },
+  "spun": {
+   "color": "#c9ced5",
+   "metal": 1,
+   "rough": 0.16,
+   "kind": "spun"
+  },
+  "paint": {
+   "color": "#15171a",
+   "metal": 0,
+   "rough": 0.16,
+   "kind": "paint",
+   "clearcoat": 0.5
+  },
+  "gold": {
+   "color": "#E2A85A",
+   "metal": 1,
+   "rough": 0.22,
+   "kind": "anodized"
+  },
+  "wood": {
+   "color": "#5e3a22",
+   "metal": 0,
+   "rough": 0.45,
+   "kind": "paint",
+   "clearcoat": 0.3
+  },
+  "rubber": {
+   "color": "#0d0e10",
+   "metal": 0,
+   "rough": 0.8,
+   "kind": "rubber"
+  },
+  "glass": {
+   "color": "#e9f1f4",
+   "metal": 0,
+   "rough": 0.01,
+   "kind": "glass"
+  },
+  "water": {
+   "color": "#9fc7dc",
+   "metal": 0,
+   "rough": 0.02,
+   "kind": "glass",
+   "ior": 1.33
+  },
+  "coffee": {
+   "color": "#2a160b",
+   "metal": 0,
+   "rough": 0.08,
+   "kind": "liquid"
+  },
+  "stream": {
+   "color": "#3a1a09",
+   "metal": 0,
+   "rough": 0.12,
+   "kind": "liquid"
+  },
+  "crema": {
+   "color": "#9c6634",
+   "metal": 0,
+   "rough": 0.35,
+   "kind": "liquid"
+  },
+  "porcelain": {
+   "color": "#f1ede5",
+   "metal": 0,
+   "rough": 0.12,
+   "kind": "ceramic"
+  },
+  "dial": {
+   "color": "#f3f1ec",
+   "metal": 0,
+   "rough": 0.5,
+   "kind": "paint"
+  },
+  "ink": {
+   "color": "#16181c",
+   "metal": 0,
+   "rough": 0.5,
+   "kind": "paint"
+  },
+  "red": {
+   "color": "#c0322a",
+   "metal": 0,
+   "rough": 0.4,
+   "kind": "paint"
+  },
+  "lime": {
+   "color": "#B3ED38",
+   "metal": 0,
+   "rough": 0.4,
+   "emit": 2.5
+  }
+ },
+ "sections": [
+  {
+   "id": "base",
+   "label": "Drip tray",
+   "color": "#c3c8cf",
+   "envelope": {
+    "min": [
+     -0.152,
+     -0.202,
+     0
+    ],
+    "max": [
+     0.152,
+     0.101,
+     0.048
+    ]
+   },
+   "explode": [
+    0,
+    -0.03,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 9
+  },
+  {
+   "id": "body",
+   "label": "Body",
+   "color": "#15171a",
+   "envelope": {
+    "min": [
+     -0.152,
+     -0.136,
+     0.04
+    ],
+    "max": [
+     0.152,
+     0.192,
+     0.462
+    ]
+   },
+   "explode": [
+    0,
+    0.03,
+    0.04
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 15
+  },
+  {
+   "id": "cable",
+   "label": "Power cable",
+   "color": "#0d0e10",
+   "envelope": {
+    "min": [
+     0.09,
+     0.18,
+     0
+    ],
+    "max": [
+     0.27,
+     0.41,
+     0.08
+    ]
+   },
+   "explode": [
+    0.03,
+    0.04,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 2
+  },
+  {
+   "id": "group",
+   "label": "Group head + water spout",
+   "color": "#d9dde2",
+   "envelope": {
+    "min": [
+     -0.13,
+     -0.124,
+     0.26
+    ],
+    "max": [
+     0.05,
+     -0.02,
+     0.37
+    ]
+   },
+   "explode": [
+    0,
+    -0.05,
+    0.0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 6
+  },
+  {
+   "id": "portafilter",
+   "label": "Portafilter",
+   "color": "#5e3a22",
+   "envelope": {
+    "min": [
+     -0.05,
+     -0.265,
+     0.2
+    ],
+    "max": [
+     0.05,
+     -0.03,
+     0.277
+    ]
+   },
+   "explode": [
+    0,
+    -0.12,
+    -0.01
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 9
+  },
+  {
+   "id": "controls",
+   "label": "Gauge + valves",
+   "color": "#D6892A",
+   "envelope": {
+    "min": [
+     -0.112,
+     -0.156,
+     0.33
+    ],
+    "max": [
+     0.112,
+     -0.13,
+     0.43
+    ]
+   },
+   "explode": [
+    0,
+    -0.08,
+    0.0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 44
+  },
+  {
+   "id": "steam",
+   "label": "Steam wand",
+   "color": "#d9dde2",
+   "envelope": {
+    "min": [
+     0.1,
+     -0.14,
+     0.14
+    ],
+    "max": [
+     0.16,
+     -0.07,
+     0.335
+    ]
+   },
+   "explode": [
+    0.06,
+    -0.03,
+    0.0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 4
+  },
+  {
+   "id": "tank",
+   "label": "Water tank",
+   "color": "#9fc7dc",
+   "envelope": {
+    "min": [
+     -0.14,
+     0.19,
+     0.06
+    ],
+    "max": [
+     0.14,
+     0.29,
+     0.43
+    ]
+   },
+   "explode": [
+    0,
+    0.13,
+    0.0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 4
+  },
+  {
+   "id": "cup",
+   "label": "Cup + espresso",
+   "color": "#f1ede5",
+   "envelope": {
+    "min": [
+     -0.065,
+     -0.135,
+     0.045
+    ],
+    "max": [
+     0.065,
+     -0.005,
+     0.215
+    ]
+   },
+   "explode": [
+    0,
+    -0.25,
+    -0.045
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 5
+  },
+  {
+   "id": "pour",
+   "label": "Espresso pour",
+   "color": "#2a160b",
+   "envelope": {
+    "min": [
+     -0.02,
+     -0.075,
+     0.095
+    ],
+    "max": [
+     0.02,
+     -0.065,
+     0.215
+    ]
+   },
+   "explode": [
+    0,
+    -0.16,
+    -0.045
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "optional": true,
+   "expect_parts": 2
+  }
+ ],
+ "parts": [
+  {
+   "id": "tray",
+   "section": "base",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.05,
+    0.0235
+   ],
+   "mat": "steel",
+   "size": [
+    0.3,
+    0.3,
+    0.035
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "tray_lip",
+   "section": "base",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.199,
+    0.03
+   ],
+   "mat": "paint",
+   "size": [
+    0.29,
+    0.006,
+    0.018
+   ],
+   "bevel": 0.002
+  },
+  {
+   "id": "tray_trim",
+   "section": "base",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.2025,
+    0.03
+   ],
+   "mat": "gold",
+   "size": [
+    0.2,
+    0.0012,
+    0.003
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "grate",
+   "section": "base",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.1,
+    0.043
+   ],
+   "mat": "chrome",
+   "size": [
+    0.26,
+    0.18,
+    0.004
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "float_flag",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    0.12,
+    -0.19,
+    0.043
+   ],
+   "mat": "red",
+   "r": 0.005,
+   "h": 0.008,
+   "segs": 24
+  },
+  {
+   "id": "foot_1",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    -0.13,
+    -0.18,
+    0.003
+   ],
+   "mat": "rubber",
+   "r": 0.012,
+   "h": 0.006,
+   "segs": 32
+  },
+  {
+   "id": "foot_2",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    0.13,
+    -0.18,
+    0.003
+   ],
+   "mat": "rubber",
+   "r": 0.012,
+   "h": 0.006,
+   "segs": 32
+  },
+  {
+   "id": "foot_3",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    -0.13,
+    0.08,
+    0.003
+   ],
+   "mat": "rubber",
+   "r": 0.012,
+   "h": 0.006,
+   "segs": 32
+  },
+  {
+   "id": "foot_4",
+   "section": "base",
+   "shape": "cyl",
+   "pos": [
+    0.13,
+    0.08,
+    0.003
+   ],
+   "mat": "rubber",
+   "r": 0.012,
+   "h": 0.006,
+   "segs": 32
+  },
+  {
+   "id": "column",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0.12,
+    0.19
+   ],
+   "mat": "steel",
+   "size": [
+    0.3,
+    0.14,
+    0.3
+   ],
+   "bevel": 0.006
+  },
+  {
+   "id": "head_box",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0.03,
+    0.38
+   ],
+   "mat": "steel",
+   "size": [
+    0.3,
+    0.32,
+    0.1
+   ],
+   "bevel": 0.01
+  },
+  {
+   "id": "front_panel",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.1305,
+    0.38
+   ],
+   "mat": "paint",
+   "size": [
+    0.28,
+    0.004,
+    0.086
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "trim_band",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0.03,
+    0.3315
+   ],
+   "mat": "gold",
+   "size": [
+    0.302,
+    0.322,
+    0.003
+   ],
+   "bevel": 0.0008
+  },
+  {
+   "id": "cup_plate",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    0.03,
+    0.432
+   ],
+   "mat": "spun",
+   "size": [
+    0.26,
+    0.28,
+    0.004
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "cup_rail",
+   "section": "body",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.004,
+   "segs": 12,
+   "smooth": 1,
+   "points": [
+    [
+     -0.135,
+     -0.115,
+     0.455
+    ],
+    [
+     0.135,
+     -0.115,
+     0.455
+    ],
+    [
+     0.135,
+     0.175,
+     0.455
+    ],
+    [
+     -0.135,
+     0.175,
+     0.455
+    ],
+    [
+     -0.135,
+     -0.115,
+     0.455
+    ]
+   ]
+  },
+  {
+   "id": "rail_post_1",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.135,
+    -0.115,
+    0.4445
+   ],
+   "mat": "chrome",
+   "r": 0.0045,
+   "h": 0.021,
+   "segs": 24
+  },
+  {
+   "id": "rail_corner_1",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    -0.135,
+    -0.115,
+    0.455
+   ],
+   "mat": "chrome",
+   "r": 0.0055
+  },
+  {
+   "id": "rail_post_2",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.135,
+    -0.115,
+    0.4445
+   ],
+   "mat": "chrome",
+   "r": 0.0045,
+   "h": 0.021,
+   "segs": 24
+  },
+  {
+   "id": "rail_corner_2",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    0.135,
+    -0.115,
+    0.455
+   ],
+   "mat": "chrome",
+   "r": 0.0055
+  },
+  {
+   "id": "rail_post_3",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    0.135,
+    0.175,
+    0.4445
+   ],
+   "mat": "chrome",
+   "r": 0.0045,
+   "h": 0.021,
+   "segs": 24
+  },
+  {
+   "id": "rail_corner_3",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    0.135,
+    0.175,
+    0.455
+   ],
+   "mat": "chrome",
+   "r": 0.0055
+  },
+  {
+   "id": "rail_post_4",
+   "section": "body",
+   "shape": "cyl",
+   "pos": [
+    -0.135,
+    0.175,
+    0.4445
+   ],
+   "mat": "chrome",
+   "r": 0.0045,
+   "h": 0.021,
+   "segs": 24
+  },
+  {
+   "id": "rail_corner_4",
+   "section": "body",
+   "shape": "sphere",
+   "pos": [
+    -0.135,
+    0.175,
+    0.455
+   ],
+   "mat": "chrome",
+   "r": 0.0055
+  },
+  {
+   "id": "logo_plate",
+   "section": "body",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.1335,
+    0.412
+   ],
+   "mat": "gold",
+   "size": [
+    0.05,
+    0.002,
+    0.008
+   ],
+   "bevel": 0.0005
+  },
+  {
+   "id": "power_cable",
+   "section": "cable",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "rubber",
+   "r": 0.004,
+   "segs": 12,
+   "points": [
+    [
+     0.1,
+     0.19,
+     0.07
+    ],
+    [
+     0.11,
+     0.215,
+     0.03
+    ],
+    [
+     0.13,
+     0.26,
+     0.007
+    ],
+    [
+     0.17,
+     0.33,
+     0.0045
+    ],
+    [
+     0.26,
+     0.4,
+     0.0045
+    ]
+   ]
+  },
+  {
+   "id": "cable_boot",
+   "section": "cable",
+   "shape": "cyl",
+   "pos": [
+    0.1,
+    0.195,
+    0.07
+   ],
+   "mat": "rubber",
+   "r": 0.007,
+   "h": 0.014,
+   "rot": [
+    -60,
+    0,
+    0
+   ],
+   "segs": 20
+  },
+  {
+   "id": "group_bell",
+   "section": "group",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0
+   ],
+   "mat": "chrome",
+   "segs": 96,
+   "profile": [
+    [
+     0,
+     0.33
+    ],
+    [
+     0.031,
+     0.33
+    ],
+    [
+     0.036,
+     0.322
+    ],
+    [
+     0.044,
+     0.31
+    ],
+    [
+     0.047,
+     0.3
+    ],
+    [
+     0.044,
+     0.29
+    ],
+    [
+     0.039,
+     0.286
+    ],
+    [
+     0.039,
+     0.276
+    ],
+    [
+     0,
+     0.276
+    ]
+   ]
+  },
+  {
+   "id": "group_ring",
+   "section": "group",
+   "shape": "torus",
+   "pos": [
+    0.0,
+    -0.07,
+    0.282
+   ],
+   "mat": "gold",
+   "R": 0.0395,
+   "r": 0.0018,
+   "segs": 96
+  },
+  {
+   "id": "lever_pivot",
+   "section": "group",
+   "shape": "cyl",
+   "pos": [
+    -0.045,
+    -0.07,
+    0.312
+   ],
+   "mat": "chrome",
+   "r": 0.006,
+   "h": 0.012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "lever",
+   "section": "group",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.0035,
+   "segs": 12,
+   "points": [
+    [
+     -0.05,
+     -0.07,
+     0.312
+    ],
+    [
+     -0.056,
+     -0.08,
+     0.33
+    ],
+    [
+     -0.058,
+     -0.1,
+     0.35
+    ],
+    [
+     -0.058,
+     -0.115,
+     0.358
+    ]
+   ]
+  },
+  {
+   "id": "lever_ball",
+   "section": "group",
+   "shape": "sphere",
+   "pos": [
+    -0.058,
+    -0.117,
+    0.36
+   ],
+   "mat": "rubber",
+   "r": 0.008
+  },
+  {
+   "id": "basket",
+   "section": "portafilter",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0
+   ],
+   "mat": "chrome",
+   "segs": 96,
+   "profile": [
+    [
+     0,
+     0.244
+    ],
+    [
+     0.031,
+     0.244
+    ],
+    [
+     0.035,
+     0.25
+    ],
+    [
+     0.037,
+     0.262
+    ],
+    [
+     0.038,
+     0.2755
+    ],
+    [
+     0,
+     0.2755
+    ]
+   ]
+  },
+  {
+   "id": "lock_ear_1",
+   "section": "portafilter",
+   "shape": "box",
+   "pos": [
+    -0.041,
+    -0.07,
+    0.27
+   ],
+   "mat": "chrome",
+   "size": [
+    0.01,
+    0.012,
+    0.006
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "lock_ear_2",
+   "section": "portafilter",
+   "shape": "box",
+   "pos": [
+    0.041,
+    -0.07,
+    0.27
+   ],
+   "mat": "chrome",
+   "size": [
+    0.01,
+    0.012,
+    0.006
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "spout_body",
+   "section": "portafilter",
+   "shape": "cyl",
+   "pos": [
+    0.0,
+    -0.07,
+    0.237
+   ],
+   "mat": "chrome",
+   "r": 0.008,
+   "r2": 0.01,
+   "h": 0.014,
+   "segs": 32
+  },
+  {
+   "id": "spout_1",
+   "section": "portafilter",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.0035,
+   "segs": 12,
+   "smooth": 4,
+   "points": [
+    [
+     0.0,
+     -0.07,
+     0.232
+    ],
+    [
+     -0.008,
+     -0.07,
+     0.225
+    ],
+    [
+     -0.013,
+     -0.07,
+     0.214
+    ]
+   ]
+  },
+  {
+   "id": "spout_2",
+   "section": "portafilter",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.0035,
+   "segs": 12,
+   "smooth": 4,
+   "points": [
+    [
+     0.0,
+     -0.07,
+     0.232
+    ],
+    [
+     0.008,
+     -0.07,
+     0.225
+    ],
+    [
+     0.013,
+     -0.07,
+     0.214
+    ]
+   ]
+  },
+  {
+   "id": "handle_arm",
+   "section": "portafilter",
+   "shape": "cyl",
+   "pos": [
+    0.0,
+    -0.122,
+    0.262
+   ],
+   "mat": "chrome",
+   "r": 0.0075,
+   "h": 0.04,
+   "rot": [
+    100,
+    0,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "ferrule",
+   "section": "portafilter",
+   "shape": "cyl",
+   "pos": [
+    0.0,
+    -0.144,
+    0.2582
+   ],
+   "mat": "gold",
+   "r": 0.0115,
+   "h": 0.008,
+   "rot": [
+    100,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "handle",
+   "section": "portafilter",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.148,
+    0.2575
+   ],
+   "mat": "wood",
+   "rot": [
+    100,
+    0,
+    0
+   ],
+   "segs": 48,
+   "profile": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0105,
+     0
+    ],
+    [
+     0.0115,
+     0.02
+    ],
+    [
+     0.0132,
+     0.07
+    ],
+    [
+     0.0128,
+     0.1
+    ],
+    [
+     0.009,
+     0.112
+    ],
+    [
+     0,
+     0.114
+    ]
+   ]
+  },
+  {
+   "id": "gauge_bezel",
+   "section": "controls",
+   "shape": "torus",
+   "pos": [
+    0,
+    -0.1345,
+    0.378
+   ],
+   "mat": "chrome",
+   "R": 0.031,
+   "r": 0.0035,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96
+  },
+  {
+   "id": "gauge_face",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0,
+    -0.1335,
+    0.378
+   ],
+   "mat": "dial",
+   "r": 0.0295,
+   "h": 0.003,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "tick_01",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.018,
+    -0.1352,
+    0.3629
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    -130.0,
+    0
+   ]
+  },
+  {
+   "id": "tick_02",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0205,
+    -0.1352,
+    0.3665
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -119.1667,
+    0
+   ]
+  },
+  {
+   "id": "tick_03",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0223,
+    -0.1352,
+    0.3706
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -108.3333,
+    0
+   ]
+  },
+  {
+   "id": "tick_04",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0233,
+    -0.1352,
+    0.3749
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -97.5,
+    0
+   ]
+  },
+  {
+   "id": "tick_05",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0235,
+    -0.1352,
+    0.3794
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    -86.6667,
+    0
+   ]
+  },
+  {
+   "id": "tick_06",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0228,
+    -0.1352,
+    0.3838
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -75.8333,
+    0
+   ]
+  },
+  {
+   "id": "tick_07",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0213,
+    -0.1352,
+    0.3879
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -65.0,
+    0
+   ]
+  },
+  {
+   "id": "tick_08",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0191,
+    -0.1352,
+    0.3918
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -54.1667,
+    0
+   ]
+  },
+  {
+   "id": "tick_09",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0161,
+    -0.1352,
+    0.3951
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    -43.3333,
+    0
+   ]
+  },
+  {
+   "id": "tick_10",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0126,
+    -0.1352,
+    0.3978
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -32.5,
+    0
+   ]
+  },
+  {
+   "id": "tick_11",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0087,
+    -0.1352,
+    0.3998
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -21.6667,
+    0
+   ]
+  },
+  {
+   "id": "tick_12",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.0044,
+    -0.1352,
+    0.4011
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    -10.8333,
+    0
+   ]
+  },
+  {
+   "id": "tick_13",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0,
+    -0.1352,
+    0.4015
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    0.0,
+    0
+   ]
+  },
+  {
+   "id": "tick_14",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0044,
+    -0.1352,
+    0.4011
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    10.8333,
+    0
+   ]
+  },
+  {
+   "id": "tick_15",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0087,
+    -0.1352,
+    0.3998
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    21.6667,
+    0
+   ]
+  },
+  {
+   "id": "tick_16",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0126,
+    -0.1352,
+    0.3978
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    32.5,
+    0
+   ]
+  },
+  {
+   "id": "tick_17",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0161,
+    -0.1352,
+    0.3951
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    43.3333,
+    0
+   ]
+  },
+  {
+   "id": "tick_18",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0191,
+    -0.1352,
+    0.3918
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    54.1667,
+    0
+   ]
+  },
+  {
+   "id": "tick_19",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0213,
+    -0.1352,
+    0.3879
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    65.0,
+    0
+   ]
+  },
+  {
+   "id": "tick_20",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0228,
+    -0.1352,
+    0.3838
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    75.8333,
+    0
+   ]
+  },
+  {
+   "id": "tick_21",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0235,
+    -0.1352,
+    0.3794
+   ],
+   "mat": "ink",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    86.6667,
+    0
+   ]
+  },
+  {
+   "id": "tick_22",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0233,
+    -0.1352,
+    0.3749
+   ],
+   "mat": "red",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    97.5,
+    0
+   ]
+  },
+  {
+   "id": "tick_23",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0223,
+    -0.1352,
+    0.3706
+   ],
+   "mat": "red",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    108.3333,
+    0
+   ]
+  },
+  {
+   "id": "tick_24",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0205,
+    -0.1352,
+    0.3665
+   ],
+   "mat": "red",
+   "size": [
+    0.0008,
+    0.0004,
+    0.003
+   ],
+   "rot": [
+    0,
+    119.1667,
+    0
+   ]
+  },
+  {
+   "id": "tick_25",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.018,
+    -0.1352,
+    0.3629
+   ],
+   "mat": "red",
+   "size": [
+    0.0008,
+    0.0004,
+    0.0055
+   ],
+   "rot": [
+    0,
+    130.0,
+    0
+   ]
+  },
+  {
+   "id": "gauge_arc",
+   "section": "controls",
+   "shape": "lathe",
+   "pos": [
+    0,
+    -0.1352,
+    0.378
+   ],
+   "mat": "gold",
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48,
+   "arc": 70,
+   "a0": 20,
+   "profile": [
+    [
+     0.0165,
+     -0.0002
+    ],
+    [
+     0.0175,
+     -0.0002
+    ],
+    [
+     0.0175,
+     0.0002
+    ],
+    [
+     0.0165,
+     0.0002
+    ]
+   ]
+  },
+  {
+   "id": "needle",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.0043,
+    -0.1357,
+    0.3841
+   ],
+   "mat": "red",
+   "size": [
+    0.0012,
+    0.0005,
+    0.02
+   ],
+   "rot": [
+    0,
+    35,
+    0
+   ]
+  },
+  {
+   "id": "needle_hub",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0,
+    -0.1358,
+    0.378
+   ],
+   "mat": "ink",
+   "r": 0.0025,
+   "h": 0.0012,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 24
+  },
+  {
+   "id": "gauge_glass",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0,
+    -0.1368,
+    0.378
+   ],
+   "mat": "glass",
+   "r": 0.0285,
+   "h": 0.0012,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "valve_base_1",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    -0.09,
+    -0.135,
+    0.38
+   ],
+   "mat": "chrome",
+   "r": 0.012,
+   "h": 0.006,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "valve_knob_1",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    -0.09,
+    -0.1445,
+    0.38
+   ],
+   "mat": "chrome",
+   "r": 0.017,
+   "h": 0.014,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96,
+   "flutes": 24,
+   "flute_depth": 0.12,
+   "flute_style": "round"
+  },
+  {
+   "id": "valve_cap_1",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    -0.09,
+    -0.1523,
+    0.38
+   ],
+   "mat": "gold",
+   "r": 0.0115,
+   "h": 0.0018,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "valve_mark_1",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    -0.09,
+    -0.1535,
+    0.3865
+   ],
+   "mat": "ink",
+   "size": [
+    0.0012,
+    0.0006,
+    0.006
+   ]
+  },
+  {
+   "id": "valve_base_2",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0.09,
+    -0.135,
+    0.38
+   ],
+   "mat": "chrome",
+   "r": 0.012,
+   "h": 0.006,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "valve_knob_2",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0.09,
+    -0.1445,
+    0.38
+   ],
+   "mat": "chrome",
+   "r": 0.017,
+   "h": 0.014,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 96,
+   "flutes": 24,
+   "flute_depth": 0.12,
+   "flute_style": "round"
+  },
+  {
+   "id": "valve_cap_2",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0.09,
+    -0.1523,
+    0.38
+   ],
+   "mat": "gold",
+   "r": 0.0115,
+   "h": 0.0018,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "valve_mark_2",
+   "section": "controls",
+   "shape": "box",
+   "pos": [
+    0.09,
+    -0.1535,
+    0.3865
+   ],
+   "mat": "ink",
+   "size": [
+    0.0012,
+    0.0006,
+    0.006
+   ]
+  },
+  {
+   "id": "button_1",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    -0.053,
+    -0.135,
+    0.35
+   ],
+   "mat": "ink",
+   "r": 0.0062,
+   "h": 0.006,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "button_ring_1",
+   "section": "controls",
+   "shape": "torus",
+   "pos": [
+    -0.053,
+    -0.1326,
+    0.35
+   ],
+   "mat": "chrome",
+   "R": 0.0068,
+   "r": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "button_2",
+   "section": "controls",
+   "shape": "cyl",
+   "pos": [
+    0.053,
+    -0.135,
+    0.35
+   ],
+   "mat": "ink",
+   "r": 0.0062,
+   "h": 0.006,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "button_ring_2",
+   "section": "controls",
+   "shape": "torus",
+   "pos": [
+    0.053,
+    -0.1326,
+    0.35
+   ],
+   "mat": "chrome",
+   "R": 0.0068,
+   "r": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "led",
+   "section": "controls",
+   "shape": "sphere",
+   "pos": [
+    0.053,
+    -0.1335,
+    0.3655
+   ],
+   "mat": "lime",
+   "r": 0.0022
+  },
+  {
+   "id": "wand_joint",
+   "section": "steam",
+   "shape": "sphere",
+   "pos": [
+    0.115,
+    -0.1,
+    0.325
+   ],
+   "mat": "chrome",
+   "r": 0.008
+  },
+  {
+   "id": "wand",
+   "section": "steam",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.0042,
+   "segs": 14,
+   "smooth": 8,
+   "points": [
+    [
+     0.115,
+     -0.1,
+     0.325
+    ],
+    [
+     0.12,
+     -0.104,
+     0.29
+    ],
+    [
+     0.128,
+     -0.11,
+     0.24
+    ],
+    [
+     0.136,
+     -0.112,
+     0.19
+    ],
+    [
+     0.14,
+     -0.11,
+     0.158
+    ]
+   ]
+  },
+  {
+   "id": "wand_sleeve",
+   "section": "steam",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "rubber",
+   "r": 0.0065,
+   "segs": 14,
+   "smooth": 4,
+   "points": [
+    [
+     0.1185,
+     -0.1025,
+     0.305
+    ],
+    [
+     0.121,
+     -0.105,
+     0.285
+    ],
+    [
+     0.124,
+     -0.107,
+     0.265
+    ]
+   ]
+  },
+  {
+   "id": "wand_tip",
+   "section": "steam",
+   "shape": "cyl",
+   "pos": [
+    0.1405,
+    -0.11,
+    0.152
+   ],
+   "mat": "chrome",
+   "r": 0.0052,
+   "r2": 0.0047,
+   "h": 0.013,
+   "segs": 32
+  },
+  {
+   "id": "water_spout",
+   "section": "group",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.004,
+   "segs": 12,
+   "smooth": 6,
+   "points": [
+    [
+     -0.115,
+     -0.1,
+     0.33
+    ],
+    [
+     -0.116,
+     -0.104,
+     0.31
+    ],
+    [
+     -0.118,
+     -0.11,
+     0.29
+    ],
+    [
+     -0.12,
+     -0.11,
+     0.27
+    ]
+   ]
+  },
+  {
+   "id": "tank_glass",
+   "section": "tank",
+   "shape": "box",
+   "pos": [
+    0,
+    0.239,
+    0.235
+   ],
+   "mat": "glass",
+   "size": [
+    0.27,
+    0.094,
+    0.33
+   ],
+   "bevel": 0.006,
+   "solid": 0.003
+  },
+  {
+   "id": "tank_water",
+   "section": "tank",
+   "shape": "box",
+   "pos": [
+    0,
+    0.239,
+    0.16
+   ],
+   "mat": "water",
+   "size": [
+    0.262,
+    0.086,
+    0.17
+   ],
+   "bevel": 0.004
+  },
+  {
+   "id": "tank_lid",
+   "section": "tank",
+   "shape": "box",
+   "pos": [
+    0,
+    0.239,
+    0.41
+   ],
+   "mat": "paint",
+   "size": [
+    0.276,
+    0.1,
+    0.02
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "tank_handle",
+   "section": "tank",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "chrome",
+   "r": 0.003,
+   "segs": 10,
+   "smooth": 4,
+   "points": [
+    [
+     -0.04,
+     0.239,
+     0.42
+    ],
+    [
+     -0.03,
+     0.239,
+     0.428
+    ],
+    [
+     0.03,
+     0.239,
+     0.428
+    ],
+    [
+     0.04,
+     0.239,
+     0.42
+    ]
+   ]
+  },
+  {
+   "id": "saucer",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0.045
+   ],
+   "mat": "porcelain",
+   "segs": 96,
+   "profile": [
+    [
+     0,
+     0
+    ],
+    [
+     0.05,
+     0
+    ],
+    [
+     0.062,
+     0.006
+    ],
+    [
+     0.064,
+     0.0095
+    ],
+    [
+     0.061,
+     0.009
+    ],
+    [
+     0.05,
+     0.0045
+    ],
+    [
+     0.03,
+     0.0035
+    ],
+    [
+     0,
+     0.0035
+    ]
+   ]
+  },
+  {
+   "id": "cup_body",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0.0485
+   ],
+   "mat": "porcelain",
+   "segs": 96,
+   "profile": [
+    [
+     0,
+     0
+    ],
+    [
+     0.022,
+     0
+    ],
+    [
+     0.026,
+     0.004
+    ],
+    [
+     0.034,
+     0.03
+    ],
+    [
+     0.0375,
+     0.055
+    ],
+    [
+     0.039,
+     0.06
+    ],
+    [
+     0.0355,
+     0.06
+    ],
+    [
+     0.0335,
+     0.055
+    ],
+    [
+     0.0305,
+     0.03
+    ],
+    [
+     0.0235,
+     0.008
+    ],
+    [
+     0,
+     0.008
+    ]
+   ]
+  },
+  {
+   "id": "cup_handle",
+   "section": "cup",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "porcelain",
+   "r": 0.0042,
+   "segs": 14,
+   "smooth": 6,
+   "points": [
+    [
+     0.035,
+     -0.07,
+     0.093
+    ],
+    [
+     0.05,
+     -0.07,
+     0.092
+    ],
+    [
+     0.056,
+     -0.07,
+     0.079
+    ],
+    [
+     0.05,
+     -0.07,
+     0.066
+    ],
+    [
+     0.033,
+     -0.07,
+     0.064
+    ]
+   ]
+  },
+  {
+   "id": "espresso",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0.0485
+   ],
+   "mat": "coffee",
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     0.0081
+    ],
+    [
+     0.0237,
+     0.0081
+    ],
+    [
+     0.0303,
+     0.03
+    ],
+    [
+     0.0333,
+     0.046
+    ],
+    [
+     0,
+     0.046
+    ]
+   ]
+  },
+  {
+   "id": "crema",
+   "section": "cup",
+   "shape": "lathe",
+   "pos": [
+    0.0,
+    -0.07,
+    0.0485
+   ],
+   "mat": "crema",
+   "segs": 64,
+   "profile": [
+    [
+     0,
+     0.045
+    ],
+    [
+     0.0333,
+     0.045
+    ],
+    [
+     0.0334,
+     0.0475
+    ],
+    [
+     0.02,
+     0.0485
+    ],
+    [
+     0,
+     0.0488
+    ]
+   ]
+  },
+  {
+   "id": "stream_1",
+   "section": "pour",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "stream",
+   "r": 0.0021,
+   "segs": 10,
+   "smooth": 4,
+   "points": [
+    [
+     -0.0135,
+     -0.07,
+     0.2125
+    ],
+    [
+     -0.012,
+     -0.07,
+     0.17
+    ],
+    [
+     -0.009,
+     -0.07,
+     0.13
+    ],
+    [
+     -0.007,
+     -0.07,
+     0.097
+    ]
+   ]
+  },
+  {
+   "id": "stream_2",
+   "section": "pour",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "stream",
+   "r": 0.0021,
+   "segs": 10,
+   "smooth": 4,
+   "points": [
+    [
+     0.0135,
+     -0.07,
+     0.2125
+    ],
+    [
+     0.012,
+     -0.07,
+     0.17
+    ],
+    [
+     0.009,
+     -0.07,
+     0.13
+    ],
+    [
+     0.007,
+     -0.07,
+     0.097
+    ]
+   ]
+  }
+ ],
+ "interfaces": [],
+ "allow_overlap": [
+  [
+   "base",
+   "body"
+  ],
+  [
+   "base",
+   "cable"
+  ],
+  [
+   "base",
+   "group"
+  ],
+  [
+   "base",
+   "portafilter"
+  ],
+  [
+   "base",
+   "controls"
+  ],
+  [
+   "base",
+   "steam"
+  ],
+  [
+   "base",
+   "tank"
+  ],
+  [
+   "base",
+   "cup"
+  ],
+  [
+   "base",
+   "pour"
+  ],
+  [
+   "body",
+   "cable"
+  ],
+  [
+   "body",
+   "group"
+  ],
+  [
+   "body",
+   "portafilter"
+  ],
+  [
+   "body",
+   "controls"
+  ],
+  [
+   "body",
+   "steam"
+  ],
+  [
+   "body",
+   "tank"
+  ],
+  [
+   "body",
+   "cup"
+  ],
+  [
+   "body",
+   "pour"
+  ],
+  [
+   "cable",
+   "group"
+  ],
+  [
+   "cable",
+   "portafilter"
+  ],
+  [
+   "cable",
+   "controls"
+  ],
+  [
+   "cable",
+   "steam"
+  ],
+  [
+   "cable",
+   "tank"
+  ],
+  [
+   "cable",
+   "cup"
+  ],
+  [
+   "cable",
+   "pour"
+  ],
+  [
+   "group",
+   "portafilter"
+  ],
+  [
+   "group",
+   "controls"
+  ],
+  [
+   "group",
+   "steam"
+  ],
+  [
+   "group",
+   "tank"
+  ],
+  [
+   "group",
+   "cup"
+  ],
+  [
+   "group",
+   "pour"
+  ],
+  [
+   "portafilter",
+   "controls"
+  ],
+  [
+   "portafilter",
+   "steam"
+  ],
+  [
+   "portafilter",
+   "tank"
+  ],
+  [
+   "portafilter",
+   "cup"
+  ],
+  [
+   "portafilter",
+   "pour"
+  ],
+  [
+   "controls",
+   "steam"
+  ],
+  [
+   "controls",
+   "tank"
+  ],
+  [
+   "controls",
+   "cup"
+  ],
+  [
+   "controls",
+   "pour"
+  ],
+  [
+   "steam",
+   "tank"
+  ],
+  [
+   "steam",
+   "cup"
+  ],
+  [
+   "steam",
+   "pour"
+  ],
+  [
+   "tank",
+   "cup"
+  ],
+  [
+   "tank",
+   "pour"
+  ],
+  [
+   "cup",
+   "pour"
+  ]
+ ],
+ "cuts": [
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.17,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.15,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.13,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.11,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.09,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.07,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.05,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "grate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.03,
+    0.043
+   ],
+   "size": [
+    0.22,
+    0.008,
+    0.01
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.08,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.094,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.108,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.122,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.136,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.15,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.164,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "head_box",
+   "shape": "box",
+   "pos": [
+    -0.15,
+    0.03,
+    0.395
+   ],
+   "size": [
+    0.006,
+    0.3,
+    0.002
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.08,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.094,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.108,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.122,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.136,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.15,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "column",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.164,
+    0.22
+   ],
+   "size": [
+    0.01,
+    0.006,
+    0.14
+   ]
+  },
+  {
+   "target": "head_box",
+   "shape": "box",
+   "pos": [
+    0.15,
+    0.03,
+    0.395
+   ],
+   "size": [
+    0.006,
+    0.3,
+    0.002
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.07,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.03,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    0.01,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    0.05,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    0.09,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  },
+  {
+   "target": "cup_plate",
+   "shape": "box",
+   "pos": [
+    0,
+    0.13,
+    0.434
+   ],
+   "size": [
+    0.22,
+    0.004,
+    0.006
+   ]
+  }
+ ],
+ "bounds": {
+  "min": [
+   -0.152,
+   -0.265,
+   0
+  ],
+  "max": [
+   0.27,
+   0.41,
+   0.462
+  ]
+ }
+}

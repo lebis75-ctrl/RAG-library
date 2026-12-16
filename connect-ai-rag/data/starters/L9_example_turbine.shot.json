@@ -1,0 +1,125 @@
+{
+ "target": [
+  0.75,
+  0,
+  -0.1
+ ],
+ "radius": 3.2,
+ "lens": 50,
+ "fstop": 4.0,
+ "floor_z": -1.06,
+ "exposure": 0.0,
+ "hdri_strength": 0.4,
+ "flame_I": 13.0,
+ "flame_light": 2500,
+ "stills": [
+  {
+   "name": "hero",
+   "az": -55,
+   "el": 12,
+   "dist": 2.7,
+   "flame": 1,
+   "focus": [
+    0.4,
+    -0.5,
+    0
+   ],
+   "target": [
+    1.15,
+    0,
+    -0.1
+   ]
+  },
+  {
+   "name": "intake",
+   "az": -160,
+   "el": 8,
+   "dist": 2.0,
+   "flame": 0,
+   "focus": [
+    -1.4,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "detail",
+   "az": -95,
+   "el": 4,
+   "dist": 1.05,
+   "flame": 0,
+   "lens": 85,
+   "fstop": 2.8,
+   "focus": [
+    0.3,
+    -0.55,
+    0
+   ]
+  },
+  {
+   "name": "exploded",
+   "az": -45,
+   "el": 20,
+   "dist": 3.6,
+   "explode": 1,
+   "flame": 0
+  },
+  {
+   "name": "flame",
+   "az": -75,
+   "el": 8,
+   "dist": 0.75,
+   "flame": 1,
+   "lens": 50,
+   "fstop": 8,
+   "target": [
+    2.7,
+    0,
+    0
+   ],
+   "focus": [
+    2.7,
+    0,
+    0
+   ]
+  }
+ ],
+ "film": {
+  "seconds": 8,
+  "fps": 24,
+  "ignite_t": 1.0,
+  "ignite_s": 1.2,
+  "keys": [
+   {
+    "t": 0,
+    "az": -110,
+    "el": 9,
+    "dist": 2.6,
+    "explode": 0
+   },
+   {
+    "t": 3.5,
+    "az": -55,
+    "el": 12,
+    "dist": 2.2,
+    "explode": 0
+   },
+   {
+    "t": 5,
+    "az": -48,
+    "el": 15,
+    "dist": 2.3,
+    "explode": 0
+   },
+   {
+    "t": 8,
+    "az": -30,
+    "el": 22,
+    "dist": 3.7,
+    "explode": 1
+   }
+  ]
+ },
+ "spin_scale": 0.06,
+ "reference": "assets/references/old_military_compressor.png"
+}

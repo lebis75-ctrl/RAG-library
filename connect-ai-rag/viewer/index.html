@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONNECT AI LAB · RAG 검색 AI 에이전트</title>
+<style>
+  :root { --gold: #D6892A; --ink: #111; --mute: #777; --line: #e8e2d8; --bg: #fff; --soft: #faf7f2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 -apple-system, "Pretendard", "Apple SD Gothic Neo", sans-serif; }
+  header { padding: 40px 48px 18px; border-bottom: 1px solid var(--line); }
+  .brand { letter-spacing: .32em; font-size: 11px; color: var(--gold); }
+  h1 { font: 300 34px/1.2 "Bodoni 72", "Didot", Georgia, serif; margin: 10px 0 4px; }
+  h1 b { font-weight: 400; color: var(--gold); }
+  .sub { color: var(--mute); font-size: 13px; }
+  .bar { display: flex; gap: 10px; margin-top: 22px; }
+  #q { flex: 1; font-size: 18px; padding: 14px 16px; border: 1px solid var(--ink); border-radius: 0; outline: none; }
+  #q:focus { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .chip { border: 1px solid var(--line); background: #fff; padding: 4px 10px; font-size: 12px; cursor: pointer; }
+  .chip.on { border-color: var(--gold); color: var(--gold); }
+  main { padding: 26px 48px 60px; }
+  .count { color: var(--mute); font-size: 12px; margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 22px; }
+  .card { border: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; }
+  .card img, .card .ph { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--soft); display: block; }
+  .ph { display: grid !important; place-items: center; color: #bbb; font-size: 12px; letter-spacing: .2em; }
+  .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .meta { font-size: 11px; color: var(--gold); letter-spacing: .06em; }
+  .t { font-weight: 600; }
+  .say { color: #444; font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .id { font: 11px ui-monospace, Menlo, monospace; color: var(--mute); }
+  .cmd { margin-top: auto; display: flex; gap: 6px; }
+  .cmd button { flex: 1; border: 1px solid var(--ink); background: #fff; padding: 7px 8px; font-size: 12px; cursor: pointer; }
+  .cmd button:hover { background: var(--ink); color: #fff; }
+  .credit { font-size: 11px; color: var(--mute); }
+  .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 8px 14px; font-size: 12px; opacity: 0; transition: opacity .2s; }
+  .toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">CONNECT AI LAB · AI BUSINESS</div>
+  <h1>RAG 검색 <b>AI 에이전트</b></h1>
+  <div class="sub">비주얼 바이브코딩 1~9강에서 모은 예제, 카탈로그, 커뮤니티 작품, 실습 프롬프트를 한 번에 찾기 (3D 도서관은 map) · 이 컴퓨터 안에서만</div>
+  <div class="bar"><input id="q" placeholder="예: 금색 로고 오프닝, 빵집 카드뉴스, 분해되는 커피 머신" autofocus></div>
+  <div class="chips" id="lessons"></div>
+  <div class="chips" id="types"></div>
+</header>
+<main>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="../data/index.js"></script>
+<script>
+const IDX = window.RAG_INDEX, LEX = window.RAG_LEX, DOCS = IDX.docs;
+const TYPE_KO = { catalog: '카탈로그', example: '예제', community: '커뮤니티', recipe: '레시피', block: '블록', practice: '실습', prompt: '교재 프롬프트', assignment: '숙제', memo: '참고 메모' };
+const HANGUL = /[가-힣]+/g, WORD = /[a-z0-9][a-z0-9.+#-]*/g;
+const STOP = new Set(['the','a','an','and','or','of','to','in','on','for','with','my','me','it','is','make','one','like','만들어','줘','해','해줘','같은','내','좀','하나']);
+function tokens(text) {
+  const t = String(text || '').toLowerCase(), out = [];
+  for (const w of t.match(WORD) || []) { const s = w.replace(/[.\-]+$/, ''); if (s.length > 1 && !STOP.has(s)) out.push(s.endsWith('s') && s.length > 3 && !s.endsWith('ss') ? s.slice(0, -1) : s); }
+  for (const r of t.match(HANGUL) || []) { if (STOP.has(r)) continue; if (r.length <= 2) out.push(r); else for (let i = 0; i < r.length - 1; i++) out.push(r.slice(i, i + 2)); }
+  return out;
+}
+function expand(q) { q = q.toLowerCase(); const x = []; for (const [k, v] of Object.entries(LEX.ko)) if (q.includes(k)) x.push(v); for (const [k, v] of Object.entries(LEX.en)) if (q.includes(k)) x.push(v); return x.join(' '); }
+const FIELDS = [['title',3],['titleKo',3],['tags',2],['say',1.4],['sayKo',1.4],['about',1],['aboutKo',1],['fields',.5],['lessonKo',.5],['lessonEn',.5],['tool',.6],['id',1]];
+const TF = [], DF = new Map(); let AVG = 0;
+for (const d of DOCS) { const m = new Map(); let len = 0; for (const [f, w] of FIELDS) { const v = Array.isArray(d[f]) ? d[f].join(' ') : d[f]; for (const k of tokens(v)) { m.set(k, (m.get(k) || 0) + w); len += w; } } TF.push({ m, len }); AVG += len; for (const k of m.keys()) DF.set(k, (DF.get(k) || 0) + 1); }
+AVG /= DOCS.length;
+function score(q) {
+  const w = new Map(); const qt = tokens(q); for (const t of qt) w.set(t, (w.get(t) || 0) + 1); for (const t of tokens(expand(q))) if (!qt.includes(t)) w.set(t, (w.get(t) || 0) + .7);
+  const s = new Float64Array(DOCS.length), N = DOCS.length;
+  for (const [t, qw] of w) { const n = DF.get(t); if (!n) continue; const idf = Math.log(1 + (N - n + .5) / (n + .5)); for (let i = 0; i < N; i++) { const f = TF[i].m.get(t); if (f) s[i] += qw * idf * f * 2.2 / (f + 1.2 * (.25 + .75 * TF[i].len / AVG)); } }
+  return s;
+}
+const state = { lesson: null, type: null };
+function chips(id, items, key) {
+  const el = document.getElementById(id);
+  el.innerHTML = '';
+  for (const [v, label] of [[null, '전체'], ...items]) {
+    const b = document.createElement('button'); b.className = 'chip' + (state[key] === v ? ' on' : ''); b.textContent = label;
+    b.onclick = () => { state[key] = v; chips(id, items, key); render(); }; el.appendChild(b);
+  }
+}
+const LESSONS = Object.entries(IDX.lessons).filter(([k]) => k !== '0').map(([k, v]) => [Number(k), v.split(' ')[0]]).concat([[0, '참고 메모']]);
+const TYPES = Object.keys(TYPE_KO).map((t) => [t, TYPE_KO[t]]);
+chips('lessons', LESSONS, 'lesson'); chips('types', TYPES, 'type');
+const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function toast(t) { const el = document.getElementById('toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1400); }
+function copy(t) { navigator.clipboard.writeText(t).then(() => toast('복사했어요'), () => prompt('복사', t)); }
+function render() {
+  const q = document.getElementById('q').value.trim();
+  let order;
+  if (q) { const s = score(q); order = [...s.keys()].filter((i) => s[i] > 0).sort((a, b) => s[b] - s[a]); }
+  else order = [...DOCS.keys()].filter((i) => DOCS[i].thumb && ['example', 'recipe'].includes(DOCS[i].type));
+  order = order.filter((i) => (state.lesson == null || DOCS[i].lesson === state.lesson) && (state.type == null || DOCS[i].type === state.type)).slice(0, 60);
+  document.getElementById('count').textContent = q ? `"${q}" · ${order.length}개 (위에서부터 가까운 순)` : `처음 화면: 미리보기가 있는 예제와 레시피 · 전체 ${DOCS.length}개`;
+  document.getElementById('grid').innerHTML = order.map((i) => {
+    const d = DOCS[i];
+    const img = d.thumb ? `<img loading="lazy" src="../data/thumbs/${esc(d.thumb)}">` : '<div class="ph">NO PREVIEW</div>';
+    return `<div class="card">${img}<div class="body"><div class="meta">${esc(d.lessonKo.split(' ')[0])} · ${esc(TYPE_KO[d.type] || d.type)}</div><div class="t">${esc(d.titleKo || d.title)}</div><div class="say">${esc(d.sayKo || d.say || d.aboutKo || d.about || '')}</div><div class="id">${esc(d.id)}</div>${d.credit || d.url ? `<div class="credit">${esc([d.credit, d.license].filter(Boolean).join(' · ').slice(0, 90))}</div>` : ''}<div class="cmd"><button data-c="${esc(`npx connect-ai-rag adapt ${d.id} my-${(d.id.split('/').pop() || 'start').replace(/[^a-z0-9-]/gi, '')}`)}">이걸로 시작</button><button data-c="${esc(d.sayKo || d.say || d.use || d.id)}">문장 복사</button></div></div></div>`;
+  }).join('');
+  document.querySelectorAll('.cmd button').forEach((b) => (b.onclick = () => copy(b.dataset.c)));
+}
+const qEl = document.getElementById('q');
+qEl.value = decodeURIComponent(location.hash.slice(1) || '');
+qEl.addEventListener('input', () => { history.replaceState(null, '', '#' + encodeURIComponent(qEl.value)); render(); });
+render();
+</script>
+</body>
+</html>

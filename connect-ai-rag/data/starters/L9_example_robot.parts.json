@@ -1,0 +1,5017 @@
+{
+ "name": "LINK-mini robot (CONNECT AI LAB original design)",
+ "units": "metres",
+ "tolerance": 0.002,
+ "materials": {
+  "shell": {
+   "color": "#141518",
+   "metal": 0,
+   "rough": 0.2,
+   "kind": "paint",
+   "clearcoat": 0.45
+  },
+  "lime": {
+   "color": "#B3ED38",
+   "metal": 0,
+   "rough": 0.38,
+   "kind": "paint",
+   "clearcoat": 0.2
+  },
+  "servo": {
+   "color": "#26282c",
+   "metal": 0,
+   "rough": 0.5,
+   "kind": "plastic"
+  },
+  "alu": {
+   "color": "#aab0b8",
+   "metal": 1,
+   "rough": 0.28,
+   "kind": "metal"
+  },
+  "steel": {
+   "color": "#c4c9d0",
+   "metal": 1,
+   "rough": 0.2,
+   "kind": "metal"
+  },
+  "rubber": {
+   "color": "#0c0d0f",
+   "metal": 0,
+   "rough": 0.85,
+   "kind": "rubber"
+  },
+  "display": {
+   "color": "#020304",
+   "metal": 0,
+   "rough": 0.03,
+   "kind": "screen"
+  },
+  "eye": {
+   "color": "#B3ED38",
+   "metal": 0,
+   "rough": 0.4,
+   "emit": 2.6
+  },
+  "core": {
+   "color": "#B3ED38",
+   "metal": 0,
+   "rough": 0.3,
+   "emit": 1.2
+  },
+  "gold": {
+   "color": "#E2A85A",
+   "metal": 1,
+   "rough": 0.22,
+   "kind": "anodized"
+  },
+  "cable": {
+   "color": "#111214",
+   "metal": 0,
+   "rough": 0.6,
+   "kind": "rubber"
+  }
+ },
+ "sections": [
+  {
+   "id": "shin_l",
+   "label": "Shin + foot L",
+   "color": "#141518",
+   "envelope": {
+    "min": [
+     0.0020000000000000018,
+     -0.065,
+     0
+    ],
+    "max": [
+     0.066,
+     0.04,
+     0.15
+    ]
+   },
+   "explode": [
+    0.09,
+    -0.02,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 28
+  },
+  {
+   "id": "leg_l",
+   "label": "Thigh + hip L",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     0.0020000000000000018,
+     -0.03,
+     0.145
+    ],
+    "max": [
+     0.066,
+     0.035,
+     0.262
+    ]
+   },
+   "explode": [
+    0.07,
+    0,
+    0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 18
+  },
+  {
+   "id": "arm_l",
+   "label": "Shoulder + arm L",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     0.05500000000000001,
+     -0.025,
+     0.3
+    ],
+    "max": [
+     0.11100000000000002,
+     0.025,
+     0.385
+    ]
+   },
+   "explode": [
+    0.07,
+    0,
+    0.03
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 17
+  },
+  {
+   "id": "hand_l",
+   "label": "Forearm + gripper L",
+   "color": "#141518",
+   "envelope": {
+    "min": [
+     0.059000000000000004,
+     -0.03,
+     0.2
+    ],
+    "max": [
+     0.10700000000000001,
+     0.025,
+     0.31
+    ]
+   },
+   "explode": [
+    0.1,
+    -0.03,
+    -0.02
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 15
+  },
+  {
+   "id": "shin_r",
+   "label": "Shin + foot R",
+   "color": "#141518",
+   "envelope": {
+    "min": [
+     -0.066,
+     -0.065,
+     0
+    ],
+    "max": [
+     -0.0020000000000000018,
+     0.04,
+     0.15
+    ]
+   },
+   "explode": [
+    -0.09,
+    -0.02,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 28
+  },
+  {
+   "id": "leg_r",
+   "label": "Thigh + hip R",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     -0.066,
+     -0.03,
+     0.145
+    ],
+    "max": [
+     -0.0020000000000000018,
+     0.035,
+     0.262
+    ]
+   },
+   "explode": [
+    -0.07,
+    0,
+    0.05
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 18
+  },
+  {
+   "id": "arm_r",
+   "label": "Shoulder + arm R",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     -0.11100000000000002,
+     -0.025,
+     0.3
+    ],
+    "max": [
+     -0.05500000000000001,
+     0.025,
+     0.385
+    ]
+   },
+   "explode": [
+    -0.07,
+    0,
+    0.03
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 17
+  },
+  {
+   "id": "hand_r",
+   "label": "Forearm + gripper R",
+   "color": "#141518",
+   "envelope": {
+    "min": [
+     -0.10700000000000001,
+     -0.03,
+     0.2
+    ],
+    "max": [
+     -0.059000000000000004,
+     0.025,
+     0.31
+    ]
+   },
+   "explode": [
+    -0.1,
+    -0.03,
+    -0.02
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 15
+  },
+  {
+   "id": "torso",
+   "label": "Torso",
+   "color": "#141518",
+   "envelope": {
+    "min": [
+     -0.064,
+     -0.048,
+     0.25
+    ],
+    "max": [
+     0.064,
+     0.056,
+     0.395
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.03
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 15
+  },
+  {
+   "id": "head",
+   "label": "Head",
+   "color": "#B3ED38",
+   "envelope": {
+    "min": [
+     -0.065,
+     -0.052,
+     0.39
+    ],
+    "max": [
+     0.065,
+     0.05,
+     0.5
+    ]
+   },
+   "explode": [
+    0,
+    0,
+    0.09
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "expect_parts": 53
+  }
+ ],
+ "parts": [
+  {
+   "id": "sole_l",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.008,
+    0.004
+   ],
+   "mat": "rubber",
+   "size": [
+    0.052,
+    0.1,
+    0.008
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "foot_l",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.006,
+    0.0145
+   ],
+   "mat": "shell",
+   "size": [
+    0.048,
+    0.092,
+    0.013
+   ],
+   "bevel": 0.004
+  },
+  {
+   "id": "toe_l",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0535,
+    0.0135
+   ],
+   "mat": "lime",
+   "size": [
+    0.046,
+    0.004,
+    0.01
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "ankle_l_case",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0,
+    0.038
+   ],
+   "mat": "servo",
+   "size": [
+    0.036,
+    0.026,
+    0.03
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "ankle_l_horn",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0535,
+    0,
+    0.038
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "ankle_l_hub",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0555,
+    0,
+    0.038
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "ankle_l_screw1",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    0.0046,
+    0.0426
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_l_screw2",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    -0.0046,
+    0.0426
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_l_screw3",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    -0.0046,
+    0.0334
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_l_screw4",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    0.0046,
+    0.0334
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_l_label",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0134,
+    0.038
+   ],
+   "mat": "lime",
+   "size": [
+    0.0198,
+    0.0006,
+    0.009
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "shin_br_l_plate1",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.014,
+    0,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.065
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_br_l_plate1_bolt1",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0122,
+    0,
+    0.059
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_l_plate1_bolt2",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0122,
+    0,
+    0.112
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_l_plate2",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.054,
+    0,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.065
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_br_l_plate2_bolt1",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0558,
+    0,
+    0.059
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_l_plate2_bolt2",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0558,
+    0,
+    0.112
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_l_bridge",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.0115,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.04,
+    0.003,
+    0.039
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_cover_l",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0175,
+    0.086
+   ],
+   "mat": "shell",
+   "size": [
+    0.034,
+    0.008,
+    0.05
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "shin_stripe_l",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0218,
+    0.086
+   ],
+   "mat": "lime",
+   "size": [
+    0.006,
+    0.0008,
+    0.036
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "knee_l_case",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0,
+    0.132
+   ],
+   "mat": "servo",
+   "size": [
+    0.036,
+    0.026,
+    0.03
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "knee_l_horn",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0535,
+    0,
+    0.132
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "knee_l_hub",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0555,
+    0,
+    0.132
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "knee_l_screw1",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    0.0046,
+    0.1366
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_l_screw2",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    -0.0046,
+    0.1366
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_l_screw3",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    -0.0046,
+    0.1274
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_l_screw4",
+   "section": "shin_l",
+   "shape": "cyl",
+   "pos": [
+    0.0552,
+    0.0046,
+    0.1274
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_l_label",
+   "section": "shin_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0134,
+    0.132
+   ],
+   "mat": "lime",
+   "size": [
+    0.0198,
+    0.0006,
+    0.009
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "thigh_br_l_plate1",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.014,
+    0,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.058
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_br_l_plate1_bolt1",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0122,
+    0,
+    0.153
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_l_plate1_bolt2",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0122,
+    0,
+    0.199
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_l_plate2",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.054,
+    0,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.058
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_br_l_plate2_bolt1",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0558,
+    0,
+    0.153
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_l_plate2_bolt2",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0558,
+    0,
+    0.199
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_l_bridge",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.0115,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.04,
+    0.003,
+    0.0348
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_cover_l",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.0175,
+    0.176
+   ],
+   "mat": "shell",
+   "size": [
+    0.034,
+    0.008,
+    0.04
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "hip_l_case",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0,
+    0.222
+   ],
+   "mat": "servo",
+   "size": [
+    0.03,
+    0.026,
+    0.034
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "hip_l_horn",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.034,
+    -0.0145,
+    0.222
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "hip_l_hub",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.034,
+    -0.0165,
+    0.222
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "hip_l_screw1",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0386,
+    -0.0162,
+    0.2266
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_l_screw2",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0294,
+    -0.0162,
+    0.2266
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_l_screw3",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0294,
+    -0.0162,
+    0.2174
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_l_screw4",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.0386,
+    -0.0162,
+    0.2174
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_l_label",
+   "section": "leg_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.0134,
+    0.222
+   ],
+   "mat": "lime",
+   "size": [
+    0.0165,
+    0.0006,
+    0.0102
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "hip_yaw_l",
+   "section": "leg_l",
+   "shape": "cyl",
+   "pos": [
+    0.034,
+    0,
+    0.246
+   ],
+   "mat": "alu",
+   "r": 0.014,
+   "h": 0.012,
+   "segs": 48
+  },
+  {
+   "id": "leg_cable_l",
+   "section": "leg_l",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "cable",
+   "r": 0.0022,
+   "segs": 8,
+   "points": [
+    [
+     0.049,
+     0.015,
+     0.24
+    ],
+    [
+     0.054000000000000006,
+     0.02,
+     0.2
+    ],
+    [
+     0.053000000000000005,
+     0.016,
+     0.16
+    ]
+   ]
+  },
+  {
+   "id": "shoulder_l_case",
+   "section": "arm_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0,
+    0.368
+   ],
+   "mat": "servo",
+   "size": [
+    0.026,
+    0.03,
+    0.034
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "shoulder_l_horn",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0975,
+    0,
+    0.368
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "shoulder_l_hub",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0995,
+    0,
+    0.368
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shoulder_l_screw1",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    0.0046,
+    0.3726
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_l_screw2",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    -0.0046,
+    0.3726
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_l_screw3",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    -0.0046,
+    0.3634
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_l_screw4",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    0.0046,
+    0.3634
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_l_label",
+   "section": "arm_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    -0.0154,
+    0.368
+   ],
+   "mat": "lime",
+   "size": [
+    0.0143,
+    0.0006,
+    0.0102
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "shoulder_cap_l",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.1015,
+    0,
+    0.368
+   ],
+   "mat": "lime",
+   "r": 0.012,
+   "h": 0.004,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "upper_br_l_plate1",
+   "section": "arm_l",
+   "shape": "box",
+   "pos": [
+    0.068,
+    0,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.024,
+    0.042
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "upper_br_l_plate1_bolt1",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0662,
+    0,
+    0.316
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_l_plate1_bolt2",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0662,
+    0,
+    0.346
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_l_plate2",
+   "section": "arm_l",
+   "shape": "box",
+   "pos": [
+    0.098,
+    0,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.024,
+    0.042
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "upper_br_l_plate2_bolt1",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0998,
+    0,
+    0.316
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_l_plate2_bolt2",
+   "section": "arm_l",
+   "shape": "cyl",
+   "pos": [
+    0.0998,
+    0,
+    0.346
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_l_bridge",
+   "section": "arm_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0.0105,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.03,
+    0.003,
+    0.0252
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "elbow_l_case",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0,
+    0.296
+   ],
+   "mat": "servo",
+   "size": [
+    0.026,
+    0.026,
+    0.026
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "elbow_l_horn",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0975,
+    0,
+    0.296
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "elbow_l_hub",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0995,
+    0,
+    0.296
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "elbow_l_screw1",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    0.0046,
+    0.3006
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_l_screw2",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    -0.0046,
+    0.3006
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_l_screw3",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    -0.0046,
+    0.2914
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_l_screw4",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.0992,
+    0.0046,
+    0.2914
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_l_label",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    -0.0134,
+    0.296
+   ],
+   "mat": "lime",
+   "size": [
+    0.0143,
+    0.0006,
+    0.0078
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "forearm_l",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0,
+    0.262
+   ],
+   "mat": "shell",
+   "size": [
+    0.026,
+    0.024,
+    0.036
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "wrist_l",
+   "section": "hand_l",
+   "shape": "cyl",
+   "pos": [
+    0.083,
+    0,
+    0.24
+   ],
+   "mat": "alu",
+   "r": 0.009,
+   "h": 0.008,
+   "segs": 32
+  },
+  {
+   "id": "palm_l",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0,
+    0.229
+   ],
+   "mat": "servo",
+   "size": [
+    0.024,
+    0.016,
+    0.014
+   ],
+   "bevel": 0.002
+  },
+  {
+   "id": "finger_l1",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    -0.0055,
+    0.212
+   ],
+   "mat": "alu",
+   "size": [
+    0.008,
+    0.003,
+    0.022
+   ],
+   "bevel": 0.001,
+   "rot": [
+    -8,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fingertip_l1",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    -0.0069,
+    0.2025
+   ],
+   "mat": "rubber",
+   "size": [
+    0.009,
+    0.0035,
+    0.006
+   ],
+   "bevel": 0.0012
+  },
+  {
+   "id": "finger_l2",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0.0055,
+    0.212
+   ],
+   "mat": "alu",
+   "size": [
+    0.008,
+    0.003,
+    0.022
+   ],
+   "bevel": 0.001,
+   "rot": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fingertip_l2",
+   "section": "hand_l",
+   "shape": "box",
+   "pos": [
+    0.083,
+    0.0069,
+    0.2025
+   ],
+   "mat": "rubber",
+   "size": [
+    0.009,
+    0.0035,
+    0.006
+   ],
+   "bevel": 0.0012
+  },
+  {
+   "id": "arm_cable_l",
+   "section": "arm_l",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "cable",
+   "r": 0.0018,
+   "segs": 8,
+   "points": [
+    [
+     0.07100000000000001,
+     0.014,
+     0.365
+    ],
+    [
+     0.067,
+     0.016,
+     0.34
+    ],
+    [
+     0.07,
+     0.014,
+     0.315
+    ]
+   ]
+  },
+  {
+   "id": "sole_r",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.008,
+    0.004
+   ],
+   "mat": "rubber",
+   "size": [
+    0.052,
+    0.1,
+    0.008
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "foot_r",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.006,
+    0.0145
+   ],
+   "mat": "shell",
+   "size": [
+    0.048,
+    0.092,
+    0.013
+   ],
+   "bevel": 0.004
+  },
+  {
+   "id": "toe_r",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0535,
+    0.0135
+   ],
+   "mat": "lime",
+   "size": [
+    0.046,
+    0.004,
+    0.01
+   ],
+   "bevel": 0.0015
+  },
+  {
+   "id": "ankle_r_case",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0,
+    0.038
+   ],
+   "mat": "servo",
+   "size": [
+    0.036,
+    0.026,
+    0.03
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "ankle_r_horn",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0535,
+    0,
+    0.038
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "ankle_r_hub",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0555,
+    0,
+    0.038
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "ankle_r_screw1",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    0.0046,
+    0.0426
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_r_screw2",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    -0.0046,
+    0.0426
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_r_screw3",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    -0.0046,
+    0.0334
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_r_screw4",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    0.0046,
+    0.0334
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "ankle_r_label",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0134,
+    0.038
+   ],
+   "mat": "lime",
+   "size": [
+    0.0198,
+    0.0006,
+    0.009
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "shin_br_r_plate1",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.054,
+    0,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.065
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_br_r_plate1_bolt1",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0558,
+    0,
+    0.059
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_r_plate1_bolt2",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0558,
+    0,
+    0.112
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_r_plate2",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.014,
+    0,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.065
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_br_r_plate2_bolt1",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0122,
+    0,
+    0.059
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_r_plate2_bolt2",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0122,
+    0,
+    0.112
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shin_br_r_bridge",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.0115,
+    0.0855
+   ],
+   "mat": "alu",
+   "size": [
+    0.04,
+    0.003,
+    0.039
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "shin_cover_r",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0175,
+    0.086
+   ],
+   "mat": "shell",
+   "size": [
+    0.034,
+    0.008,
+    0.05
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "shin_stripe_r",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0218,
+    0.086
+   ],
+   "mat": "lime",
+   "size": [
+    0.006,
+    0.0008,
+    0.036
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "knee_r_case",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0,
+    0.132
+   ],
+   "mat": "servo",
+   "size": [
+    0.036,
+    0.026,
+    0.03
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "knee_r_horn",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0535,
+    0,
+    0.132
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "knee_r_hub",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0555,
+    0,
+    0.132
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "knee_r_screw1",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    0.0046,
+    0.1366
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_r_screw2",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    -0.0046,
+    0.1366
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_r_screw3",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    -0.0046,
+    0.1274
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_r_screw4",
+   "section": "shin_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0552,
+    0.0046,
+    0.1274
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "knee_r_label",
+   "section": "shin_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0134,
+    0.132
+   ],
+   "mat": "lime",
+   "size": [
+    0.0198,
+    0.0006,
+    0.009
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "thigh_br_r_plate1",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.054,
+    0,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.058
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_br_r_plate1_bolt1",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0558,
+    0,
+    0.153
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_r_plate1_bolt2",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0558,
+    0,
+    0.199
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_r_plate2",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.014,
+    0,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.026,
+    0.058
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_br_r_plate2_bolt1",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0122,
+    0,
+    0.153
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_r_plate2_bolt2",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0122,
+    0,
+    0.199
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "thigh_br_r_bridge",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.0115,
+    0.176
+   ],
+   "mat": "alu",
+   "size": [
+    0.04,
+    0.003,
+    0.0348
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "thigh_cover_r",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.0175,
+    0.176
+   ],
+   "mat": "shell",
+   "size": [
+    0.034,
+    0.008,
+    0.04
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "hip_r_case",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0,
+    0.222
+   ],
+   "mat": "servo",
+   "size": [
+    0.03,
+    0.026,
+    0.034
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "hip_r_horn",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.034,
+    -0.0145,
+    0.222
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "hip_r_hub",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.034,
+    -0.0165,
+    0.222
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "hip_r_screw1",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0294,
+    -0.0162,
+    0.2266
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_r_screw2",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0386,
+    -0.0162,
+    0.2266
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_r_screw3",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0386,
+    -0.0162,
+    0.2174
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_r_screw4",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0294,
+    -0.0162,
+    0.2174
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "hip_r_label",
+   "section": "leg_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.0134,
+    0.222
+   ],
+   "mat": "lime",
+   "size": [
+    0.0165,
+    0.0006,
+    0.0102
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "hip_yaw_r",
+   "section": "leg_r",
+   "shape": "cyl",
+   "pos": [
+    -0.034,
+    0,
+    0.246
+   ],
+   "mat": "alu",
+   "r": 0.014,
+   "h": 0.012,
+   "segs": 48
+  },
+  {
+   "id": "leg_cable_r",
+   "section": "leg_r",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "cable",
+   "r": 0.0022,
+   "segs": 8,
+   "points": [
+    [
+     -0.049,
+     0.015,
+     0.24
+    ],
+    [
+     -0.054000000000000006,
+     0.02,
+     0.2
+    ],
+    [
+     -0.053000000000000005,
+     0.016,
+     0.16
+    ]
+   ]
+  },
+  {
+   "id": "shoulder_r_case",
+   "section": "arm_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0,
+    0.368
+   ],
+   "mat": "servo",
+   "size": [
+    0.026,
+    0.03,
+    0.034
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "shoulder_r_horn",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0975,
+    0,
+    0.368
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "shoulder_r_hub",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0995,
+    0,
+    0.368
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "shoulder_r_screw1",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    0.0046,
+    0.3726
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_r_screw2",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    -0.0046,
+    0.3726
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_r_screw3",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    -0.0046,
+    0.3634
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_r_screw4",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    0.0046,
+    0.3634
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "shoulder_r_label",
+   "section": "arm_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    -0.0154,
+    0.368
+   ],
+   "mat": "lime",
+   "size": [
+    0.0143,
+    0.0006,
+    0.0102
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "shoulder_cap_r",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.1015,
+    0,
+    0.368
+   ],
+   "mat": "lime",
+   "r": 0.012,
+   "h": 0.004,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "upper_br_r_plate1",
+   "section": "arm_r",
+   "shape": "box",
+   "pos": [
+    -0.098,
+    0,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.024,
+    0.042
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "upper_br_r_plate1_bolt1",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0998,
+    0,
+    0.316
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_r_plate1_bolt2",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0998,
+    0,
+    0.346
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_r_plate2",
+   "section": "arm_r",
+   "shape": "box",
+   "pos": [
+    -0.068,
+    0,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.003,
+    0.024,
+    0.042
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "upper_br_r_plate2_bolt1",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0662,
+    0,
+    0.316
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_r_plate2_bolt2",
+   "section": "arm_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0662,
+    0,
+    0.346
+   ],
+   "mat": "steel",
+   "r": 0.0022,
+   "h": 0.0012,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "upper_br_r_bridge",
+   "section": "arm_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0.0105,
+    0.331
+   ],
+   "mat": "alu",
+   "size": [
+    0.03,
+    0.003,
+    0.0252
+   ],
+   "bevel": 0.001
+  },
+  {
+   "id": "elbow_r_case",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0,
+    0.296
+   ],
+   "mat": "servo",
+   "size": [
+    0.026,
+    0.026,
+    0.026
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "elbow_r_horn",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0975,
+    0,
+    0.296
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "elbow_r_hub",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0995,
+    0,
+    0.296
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "elbow_r_screw1",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    0.0046,
+    0.3006
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_r_screw2",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    -0.0046,
+    0.3006
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_r_screw3",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    -0.0046,
+    0.2914
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_r_screw4",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.0992,
+    0.0046,
+    0.2914
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "elbow_r_label",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    -0.0134,
+    0.296
+   ],
+   "mat": "lime",
+   "size": [
+    0.0143,
+    0.0006,
+    0.0078
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "forearm_r",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0,
+    0.262
+   ],
+   "mat": "shell",
+   "size": [
+    0.026,
+    0.024,
+    0.036
+   ],
+   "bevel": 0.005
+  },
+  {
+   "id": "wrist_r",
+   "section": "hand_r",
+   "shape": "cyl",
+   "pos": [
+    -0.083,
+    0,
+    0.24
+   ],
+   "mat": "alu",
+   "r": 0.009,
+   "h": 0.008,
+   "segs": 32
+  },
+  {
+   "id": "palm_r",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0,
+    0.229
+   ],
+   "mat": "servo",
+   "size": [
+    0.024,
+    0.016,
+    0.014
+   ],
+   "bevel": 0.002
+  },
+  {
+   "id": "finger_r1",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    -0.0055,
+    0.212
+   ],
+   "mat": "alu",
+   "size": [
+    0.008,
+    0.003,
+    0.022
+   ],
+   "bevel": 0.001,
+   "rot": [
+    -8,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fingertip_r1",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    -0.0069,
+    0.2025
+   ],
+   "mat": "rubber",
+   "size": [
+    0.009,
+    0.0035,
+    0.006
+   ],
+   "bevel": 0.0012
+  },
+  {
+   "id": "finger_r2",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0.0055,
+    0.212
+   ],
+   "mat": "alu",
+   "size": [
+    0.008,
+    0.003,
+    0.022
+   ],
+   "bevel": 0.001,
+   "rot": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "fingertip_r2",
+   "section": "hand_r",
+   "shape": "box",
+   "pos": [
+    -0.083,
+    0.0069,
+    0.2025
+   ],
+   "mat": "rubber",
+   "size": [
+    0.009,
+    0.0035,
+    0.006
+   ],
+   "bevel": 0.0012
+  },
+  {
+   "id": "arm_cable_r",
+   "section": "arm_r",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "cable",
+   "r": 0.0018,
+   "segs": 8,
+   "points": [
+    [
+     -0.07100000000000001,
+     0.014,
+     0.365
+    ],
+    [
+     -0.067,
+     0.016,
+     0.34
+    ],
+    [
+     -0.07,
+     0.014,
+     0.315
+    ]
+   ]
+  },
+  {
+   "id": "pelvis",
+   "section": "torso",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    0.262
+   ],
+   "mat": "shell",
+   "size": [
+    0.1,
+    0.058,
+    0.022
+   ],
+   "bevel": 0.006
+  },
+  {
+   "id": "waist",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.28
+   ],
+   "mat": "alu",
+   "r": 0.026,
+   "h": 0.014,
+   "segs": 64,
+   "flutes": 36,
+   "flute_depth": 0.04,
+   "flute_style": "round"
+  },
+  {
+   "id": "chest",
+   "section": "torso",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    0.335
+   ],
+   "mat": "shell",
+   "size": [
+    0.12,
+    0.084,
+    0.1
+   ],
+   "bevel": 0.014
+  },
+  {
+   "id": "core_bezel",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    0,
+    -0.0425,
+    0.335
+   ],
+   "mat": "alu",
+   "r": 0.0195,
+   "ri": 0.0145,
+   "h": 0.004,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "core_ring",
+   "section": "torso",
+   "shape": "torus",
+   "pos": [
+    0,
+    -0.0445,
+    0.335
+   ],
+   "mat": "core",
+   "R": 0.0168,
+   "r": 0.0016,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 64
+  },
+  {
+   "id": "core_disc",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    0,
+    -0.0425,
+    0.335
+   ],
+   "mat": "display",
+   "r": 0.0145,
+   "h": 0.003,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "core_dot",
+   "section": "torso",
+   "shape": "sphere",
+   "pos": [
+    0,
+    -0.0445,
+    0.335
+   ],
+   "mat": "core",
+   "r": 0.004
+  },
+  {
+   "id": "chest_screw_1",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    -0.045,
+    -0.0421,
+    0.375
+   ],
+   "mat": "steel",
+   "r": 0.0018,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "chest_screw_2",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    0.045,
+    -0.0421,
+    0.375
+   ],
+   "mat": "steel",
+   "r": 0.0018,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "chest_screw_3",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    -0.045,
+    -0.0421,
+    0.295
+   ],
+   "mat": "steel",
+   "r": 0.0018,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "chest_screw_4",
+   "section": "torso",
+   "shape": "cyl",
+   "pos": [
+    0.045,
+    -0.0421,
+    0.295
+   ],
+   "mat": "steel",
+   "r": 0.0018,
+   "h": 0.0008,
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "chest_badge",
+   "section": "torso",
+   "shape": "box",
+   "pos": [
+    0.03,
+    -0.0423,
+    0.355
+   ],
+   "mat": "gold",
+   "size": [
+    0.014,
+    0.0008,
+    0.004
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "battery",
+   "section": "torso",
+   "shape": "box",
+   "pos": [
+    0,
+    0.0455,
+    0.335
+   ],
+   "mat": "servo",
+   "size": [
+    0.08,
+    0.01,
+    0.07
+   ],
+   "bevel": 0.003
+  },
+  {
+   "id": "battery_latch",
+   "section": "torso",
+   "shape": "box",
+   "pos": [
+    0,
+    0.0508,
+    0.368
+   ],
+   "mat": "lime",
+   "size": [
+    0.02,
+    0.002,
+    0.006
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "battery_cable",
+   "section": "torso",
+   "shape": "tube",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "mat": "cable",
+   "r": 0.0025,
+   "segs": 10,
+   "points": [
+    [
+     0.03,
+     0.051,
+     0.31
+    ],
+    [
+     0.04,
+     0.05,
+     0.29
+    ],
+    [
+     0.036,
+     0.03,
+     0.272
+    ],
+    [
+     0.034,
+     0.012,
+     0.262
+    ]
+   ]
+  },
+  {
+   "id": "neck_case",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    0.403
+   ],
+   "mat": "servo",
+   "size": [
+    0.026,
+    0.026,
+    0.018
+   ],
+   "bevel": 0.0025
+  },
+  {
+   "id": "neck_horn",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.4135
+   ],
+   "mat": "alu",
+   "r": 0.0095,
+   "h": 0.003,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "neck_hub",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0,
+    0,
+    0.4155
+   ],
+   "mat": "steel",
+   "r": 0.003,
+   "h": 0.0015,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 6
+  },
+  {
+   "id": "neck_screw1",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0.0046,
+    0.0046,
+    0.4152
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "neck_screw2",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    -0.0046,
+    0.0046,
+    0.4152
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "neck_screw3",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    -0.0046,
+    -0.0046,
+    0.4152
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "neck_screw4",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0.0046,
+    -0.0046,
+    0.4152
+   ],
+   "mat": "steel",
+   "r": 0.0011,
+   "h": 0.0008,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "segs": 12
+  },
+  {
+   "id": "neck_label",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.0134,
+    0.403
+   ],
+   "mat": "lime",
+   "size": [
+    0.0143,
+    0.0006,
+    0.0054
+   ],
+   "bevel": 0
+  },
+  {
+   "id": "head_shell",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0,
+    0,
+    0.448
+   ],
+   "mat": "shell",
+   "size": [
+    0.1,
+    0.09,
+    0.072
+   ],
+   "bevel": 0.02,
+   "bevel_segs": 5
+  },
+  {
+   "id": "face_display",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.0425,
+    0.45
+   ],
+   "mat": "display",
+   "size": [
+    0.08,
+    0.003,
+    0.046
+   ],
+   "bevel": 0.006
+  },
+  {
+   "id": "eye1_px_01",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0231,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_02",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.019,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_03",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0149,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_10",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0272,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_11",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0231,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_12",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.019,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_13",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0149,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_14",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0108,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_20",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0272,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_21",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0231,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_22",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.019,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_23",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0149,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_24",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0108,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_31",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0231,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_32",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.019,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye1_px_33",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0149,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_01",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0149,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_02",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.019,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_03",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0231,
+    -0.0443,
+    0.4622
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_10",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0108,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_11",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0149,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_12",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.019,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_13",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0231,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_14",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0272,
+    -0.0443,
+    0.4581
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_20",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0108,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_21",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0149,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_22",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.019,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_23",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0231,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_24",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0272,
+    -0.0443,
+    0.454
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_31",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0149,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_32",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.019,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "eye2_px_33",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0231,
+    -0.0443,
+    0.4499
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0034
+   ],
+   "bevel": 0.0006
+  },
+  {
+   "id": "mouth_px_1",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0082,
+    -0.0443,
+    0.4342
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0018
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "mouth_px_2",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    -0.0041,
+    -0.0443,
+    0.436
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0018
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "mouth_px_3",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0,
+    -0.0443,
+    0.436
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0018
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "mouth_px_4",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0041,
+    -0.0443,
+    0.436
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0018
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "mouth_px_5",
+   "section": "head",
+   "shape": "box",
+   "pos": [
+    0.0082,
+    -0.0443,
+    0.4342
+   ],
+   "mat": "eye",
+   "size": [
+    0.0034,
+    0.0008,
+    0.0018
+   ],
+   "bevel": 0.0004
+  },
+  {
+   "id": "ear_1",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    -0.0515,
+    0,
+    0.45
+   ],
+   "mat": "lime",
+   "r": 0.016,
+   "ri": 0.009,
+   "h": 0.006,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "ear_core_1",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    -0.0515,
+    0,
+    0.45
+   ],
+   "mat": "alu",
+   "r": 0.009,
+   "h": 0.005,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "ear_2",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0.0515,
+    0,
+    0.45
+   ],
+   "mat": "lime",
+   "r": 0.016,
+   "ri": 0.009,
+   "h": 0.006,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 48
+  },
+  {
+   "id": "ear_core_2",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0.0515,
+    0,
+    0.45
+   ],
+   "mat": "alu",
+   "r": 0.009,
+   "h": 0.005,
+   "rot": [
+    0,
+    90,
+    0
+   ],
+   "segs": 32
+  },
+  {
+   "id": "antenna",
+   "section": "head",
+   "shape": "cyl",
+   "pos": [
+    0.025,
+    0.015,
+    0.489
+   ],
+   "mat": "alu",
+   "r": 0.0018,
+   "h": 0.012,
+   "segs": 12
+  },
+  {
+   "id": "antenna_tip",
+   "section": "head",
+   "shape": "sphere",
+   "pos": [
+    0.025,
+    0.015,
+    0.4965
+   ],
+   "mat": "core",
+   "r": 0.0035
+  }
+ ],
+ "interfaces": [],
+ "allow_overlap": [
+  [
+   "shin_l",
+   "leg_l"
+  ],
+  [
+   "shin_l",
+   "arm_l"
+  ],
+  [
+   "shin_l",
+   "hand_l"
+  ],
+  [
+   "shin_l",
+   "shin_r"
+  ],
+  [
+   "shin_l",
+   "leg_r"
+  ],
+  [
+   "shin_l",
+   "arm_r"
+  ],
+  [
+   "shin_l",
+   "hand_r"
+  ],
+  [
+   "shin_l",
+   "torso"
+  ],
+  [
+   "shin_l",
+   "head"
+  ],
+  [
+   "leg_l",
+   "arm_l"
+  ],
+  [
+   "leg_l",
+   "hand_l"
+  ],
+  [
+   "leg_l",
+   "shin_r"
+  ],
+  [
+   "leg_l",
+   "leg_r"
+  ],
+  [
+   "leg_l",
+   "arm_r"
+  ],
+  [
+   "leg_l",
+   "hand_r"
+  ],
+  [
+   "leg_l",
+   "torso"
+  ],
+  [
+   "leg_l",
+   "head"
+  ],
+  [
+   "arm_l",
+   "hand_l"
+  ],
+  [
+   "arm_l",
+   "shin_r"
+  ],
+  [
+   "arm_l",
+   "leg_r"
+  ],
+  [
+   "arm_l",
+   "arm_r"
+  ],
+  [
+   "arm_l",
+   "hand_r"
+  ],
+  [
+   "arm_l",
+   "torso"
+  ],
+  [
+   "arm_l",
+   "head"
+  ],
+  [
+   "hand_l",
+   "shin_r"
+  ],
+  [
+   "hand_l",
+   "leg_r"
+  ],
+  [
+   "hand_l",
+   "arm_r"
+  ],
+  [
+   "hand_l",
+   "hand_r"
+  ],
+  [
+   "hand_l",
+   "torso"
+  ],
+  [
+   "hand_l",
+   "head"
+  ],
+  [
+   "shin_r",
+   "leg_r"
+  ],
+  [
+   "shin_r",
+   "arm_r"
+  ],
+  [
+   "shin_r",
+   "hand_r"
+  ],
+  [
+   "shin_r",
+   "torso"
+  ],
+  [
+   "shin_r",
+   "head"
+  ],
+  [
+   "leg_r",
+   "arm_r"
+  ],
+  [
+   "leg_r",
+   "hand_r"
+  ],
+  [
+   "leg_r",
+   "torso"
+  ],
+  [
+   "leg_r",
+   "head"
+  ],
+  [
+   "arm_r",
+   "hand_r"
+  ],
+  [
+   "arm_r",
+   "torso"
+  ],
+  [
+   "arm_r",
+   "head"
+  ],
+  [
+   "hand_r",
+   "torso"
+  ],
+  [
+   "hand_r",
+   "head"
+  ],
+  [
+   "torso",
+   "head"
+  ]
+ ],
+ "cuts": [
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.033,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    -0.016,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.001,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.018,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_l",
+   "shape": "box",
+   "pos": [
+    0.034,
+    0.035,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.033,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    -0.016,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.001,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.018,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "sole_r",
+   "shape": "box",
+   "pos": [
+    -0.034,
+    0.035,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.042,
+    0.3
+   ],
+   "size": [
+    0.1,
+    0.006,
+    0.0012
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.042,
+    0.37
+   ],
+   "size": [
+    0.1,
+    0.006,
+    0.0012
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    -0.01,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    -0.01,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    -0.004,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    -0.004,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    0.002,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    0.002,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    0.008,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    0.008,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    0.014,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    0.014,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    -0.06,
+    0.02,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "chest",
+   "shape": "box",
+   "pos": [
+    0.06,
+    0.02,
+    0.335
+   ],
+   "size": [
+    0.008,
+    0.0028,
+    0.05
+   ]
+  },
+  {
+   "target": "head_shell",
+   "shape": "box",
+   "pos": [
+    0,
+    -0.045,
+    0.45
+   ],
+   "size": [
+    0.08,
+    0.008,
+    0.046
+   ]
+  }
+ ],
+ "bounds": {
+  "min": [
+   -0.11100000000000002,
+   -0.065,
+   0
+  ],
+  "max": [
+   0.11100000000000002,
+   0.056,
+   0.5
+  ]
+ }
+}

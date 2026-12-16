@@ -1,0 +1,90 @@
+{
+ "target": [
+  -0.004,
+  -0.035,
+  0.008
+ ],
+ "radius": 0.2,
+ "lens": 85,
+ "fstop": 8,
+ "floor_z": -0.0447,
+ "exposure": 0.1,
+ "hdri_strength": 0.5,
+ "stills": [
+  {
+   "name": "hero",
+   "az": -52,
+   "el": 14,
+   "dist": 3.44,
+   "focus": [
+    -0.006,
+    -0.1,
+    0
+   ]
+  },
+  {
+   "name": "front",
+   "az": -90,
+   "el": 5,
+   "dist": 3.1,
+   "focus": [
+    -0.006,
+    -0.1,
+    0
+   ]
+  },
+  {
+   "name": "rear",
+   "az": 140,
+   "el": 18,
+   "dist": 3.38,
+   "focus": [
+    0.0,
+    0.025,
+    0.01
+   ]
+  },
+  {
+   "name": "exploded",
+   "az": -40,
+   "el": 16,
+   "dist": 5.73,
+   "explode": 1,
+   "target": [
+    -0.004,
+    -0.11,
+    0.01
+   ],
+   "fstop": 11
+  }
+ ],
+ "film": {
+  "seconds": 6,
+  "fps": 24,
+  "keys": [
+   {
+    "t": 0,
+    "az": -95,
+    "el": 6,
+    "dist": 3.1,
+    "explode": 0
+   },
+   {
+    "t": 2.5,
+    "az": -50,
+    "el": 14,
+    "dist": 3.44,
+    "explode": 0
+   },
+   {
+    "t": 6,
+    "az": -35,
+    "el": 18,
+    "dist": 5.0,
+    "explode": 1
+   }
+  ]
+ },
+ "light": 0.7,
+ "reference": "assets/references/vintage_video_camera.png"
+}

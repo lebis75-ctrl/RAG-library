@@ -1,0 +1,17 @@
+[
+ {"q": "세미나 시작 전에 띄울 카운트다운 화면", "want": ["L8:recipe/signage/event-welcome", "L8:practice/15"]},
+ {"q": "이메일 맨 위 세일 배너 움직이는 gif", "want": ["L8:recipe/banner/email-sale", "L8:practice/7"]},
+ {"q": "카메라 렌즈가 분해되는 제품 3D", "want": ["L9:example/camera", "L9:practice/8"]},
+ {"q": "용이 나오는 90초 영화", "want": ["L5:example/19-dragon-film"]},
+ {"q": "건물이 스스로 지어지는 애니메이션", "want": ["L5:example/24-self-building"]},
+ {"q": "태양계 행성이 빨리 도는 장면", "want": ["L5:example/25-solar-system", "L6:textbook/8"]},
+ {"q": "스마트스토어 상세페이지", "want": ["L8:recipe/product-page/detail", "L8:practice/17"]},
+ {"q": "고객 후기 별점 카드", "want": ["L8:recipe/card/review", "L8:practice/3"]},
+ {"q": "인스타 스토리 오픈 D-day 티저", "want": ["L8:recipe/social/story-countdown", "L8:practice/6"]},
+ {"q": "밤의 도시 빌딩이 자라나는 블렌더", "want": ["L6:textbook/9"]},
+ {"q": "파워포인트 파일로 영업 제안서", "want": ["L8:practice/20"]},
+ {"q": "talking AI assistant face made of light", "want": ["L5:example/16-ai-face"]},
+ {"q": "떨어지는 빵을 받는 게임", "want": ["L8:recipe/game/catch", "L8:practice/27"]},
+ {"q": "부품 파일 숫자 검사가 실수를 잡는 법", "want": ["L9:practice/3"]},
+ {"q": "기계식 나비 날개", "want": ["L5:example/26-mechanical-butterfly"]}
+]

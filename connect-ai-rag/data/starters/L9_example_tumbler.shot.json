@@ -1,0 +1,96 @@
+{
+ "target": [
+  0,
+  0,
+  0.125
+ ],
+ "radius": 0.22,
+ "lens": 70,
+ "floor_z": 0,
+ "exposure": 0.05,
+ "stills": [
+  {
+   "name": "hero",
+   "az": -50,
+   "el": 14,
+   "dist": 4.5,
+   "target": [
+    0,
+    0,
+    0.13
+   ]
+  },
+  {
+   "name": "detail",
+   "az": -35,
+   "el": 34,
+   "dist": 1.55,
+   "lens": 100,
+   "fstop": 5.6,
+   "target": [
+    0.004,
+    0,
+    0.2
+   ],
+   "focus": [
+    0.004,
+    -0.02,
+    0.2
+   ]
+  },
+  {
+   "name": "top",
+   "az": -70,
+   "el": 40,
+   "dist": 3.0,
+   "target": [
+    0,
+    0,
+    0.16
+   ]
+  },
+  {
+   "name": "exploded",
+   "az": -45,
+   "el": 16,
+   "dist": 6.4,
+   "explode": 1,
+   "target": [
+    0,
+    0,
+    0.15
+   ]
+  }
+ ],
+ "film": {
+  "seconds": 4,
+  "fps": 24,
+  "keys": [
+   {
+    "t": 0,
+    "az": -100,
+    "el": 10,
+    "dist": 4.6,
+    "explode": 0
+   },
+   {
+    "t": 2.5,
+    "az": -40,
+    "el": 14,
+    "dist": 4.2,
+    "explode": 0
+   },
+   {
+    "t": 4,
+    "az": -30,
+    "el": 16,
+    "dist": 6.2,
+    "explode": 1
+   }
+  ]
+ },
+ "fstop": 8,
+ "hdri_strength": 0.5,
+ "light": 0.8,
+ "reference": "assets/references/plastic_thermos.png"
+}

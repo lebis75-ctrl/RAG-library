@@ -1,0 +1,96 @@
+{
+ "target": [
+  0,
+  0,
+  0.235
+ ],
+ "radius": 0.45,
+ "lens": 70,
+ "fstop": 8,
+ "floor_z": 0,
+ "exposure": 0.05,
+ "hdri_strength": 0.5,
+ "light": 0.8,
+ "stills": [
+  {
+   "name": "hero",
+   "az": -60,
+   "el": 10,
+   "dist": 4.39,
+   "focus": [
+    0,
+    -0.04,
+    0.33
+   ]
+  },
+  {
+   "name": "front",
+   "az": -90,
+   "el": 6,
+   "dist": 4.26,
+   "focus": [
+    0,
+    -0.045,
+    0.33
+   ]
+  },
+  {
+   "name": "detail",
+   "az": -70,
+   "el": 6,
+   "dist": 1.0,
+   "lens": 100,
+   "fstop": 4,
+   "target": [
+    0,
+    -0.04,
+    0.42
+   ],
+   "focus": [
+    0,
+    -0.044,
+    0.45
+   ]
+  },
+  {
+   "name": "exploded",
+   "az": -45,
+   "el": 14,
+   "dist": 5.3,
+   "explode": 1,
+   "target": [
+    0,
+    0,
+    0.27
+   ]
+  }
+ ],
+ "film": {
+  "seconds": 6,
+  "fps": 24,
+  "keys": [
+   {
+    "t": 0,
+    "az": -110,
+    "el": 8,
+    "dist": 3.99,
+    "explode": 0
+   },
+   {
+    "t": 2.5,
+    "az": -62,
+    "el": 10,
+    "dist": 4.39,
+    "explode": 0
+   },
+   {
+    "t": 6,
+    "az": -42,
+    "el": 14,
+    "dist": 5.72,
+    "explode": 1
+   }
+  ]
+ },
+ "reference": "assets/references/industrial_microscope.png"
+}

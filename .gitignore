@@ -1,0 +1,29 @@
+# 대용량 zip 및 압축 해제된 도서관 묶음 폴더 제외
+*.zip
+*.part
+
+# 압축 해제된 제이 도서관 묶음 폴더
+polyhaven-tex-*/
+polyhaven-models-*/
+polyhaven-hdri-*/
+ambientcg-*/
+scenario-*/
+google-scanned-*/
+blender-studio/
+blender-studio-ccby/
+ccby-models/
+kaykit/
+kenney/
+khronos/
+motion-kit/
+nasa/
+polypizza-cc0/
+polypizza-ccby/
+quaternius/
+smithsonian/
+style-gallery/
+
+# 시스템 및 임시 파일
+node_modules/
+.DS_Store
+Thumbs.db

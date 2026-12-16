@@ -1,0 +1,627 @@
+[
+ {
+  "id": "ambientcg-01",
+  "title": "ambientCG 재질 (CC0) 01부",
+  "count": 72,
+  "licenses": {
+   "CC0": 72
+  },
+  "file": "ambientcg-01.zip",
+  "bytes": 1773295115,
+  "sha256": "d5263a173cbd6b5eee0a7b458ae97f03b9cd61414018414eb59cbcc923015158",
+  "built": "2026-12-09",
+  "driveId": "1ZcFWw-k5sNXWVpz4SCEZregVh-PK64Nr"
+ },
+ {
+  "id": "ambientcg-02",
+  "title": "ambientCG 재질 (CC0) 02부",
+  "count": 67,
+  "licenses": {
+   "CC0": 67
+  },
+  "file": "ambientcg-02.zip",
+  "bytes": 1789989584,
+  "sha256": "c8bb785c3b55f24fdaf33584b4865eeb304a8cd9435a8cd4812060a13848e2dd",
+  "built": "2026-12-09",
+  "driveId": "1CCjFxo8xfPJTRVe9ndKmqyJyJAsohNAa"
+ },
+ {
+  "id": "ambientcg-03",
+  "title": "ambientCG 재질 (CC0) 03부",
+  "count": 93,
+  "licenses": {
+   "CC0": 93
+  },
+  "file": "ambientcg-03.zip",
+  "bytes": 1778484520,
+  "sha256": "4062a4fcf12a3bf4e0d6f80dfde6e6bbfb251cf581871ccc712e6b0509752acf",
+  "built": "2026-12-09",
+  "driveId": "1gOVokn6xYC8_YJsKgHR-pBiqgz-o-4_l"
+ },
+ {
+  "id": "ambientcg-04",
+  "title": "ambientCG 재질 (CC0) 04부",
+  "count": 81,
+  "licenses": {
+   "CC0": 81
+  },
+  "file": "ambientcg-04.zip",
+  "bytes": 1781771166,
+  "sha256": "feace004c3167b6a793749c5d22636c11b4dfe21bc70d5701ecdceb34ffc6cc7",
+  "built": "2026-12-09",
+  "driveId": "1MKdrWaNsTlgOaiYrgtHWGYYZ4eWGYWW0"
+ },
+ {
+  "id": "ambientcg-05",
+  "title": "ambientCG 재질 (CC0) 05부",
+  "count": 62,
+  "licenses": {
+   "CC0": 62
+  },
+  "file": "ambientcg-05.zip",
+  "bytes": 1168022092,
+  "sha256": "c064c6ea92a76fb413fcc1307bca6a54835a64bf169bea52ee11a1edb0ea4a56",
+  "built": "2026-12-09",
+  "driveId": "1Ed16g-XHb_qq9Q7rVnpQaOCzEVWD9qSU"
+ },
+ {
+  "id": "blender-studio",
+  "title": "Blender Studio 파일 (CC0)",
+  "count": 1,
+  "licenses": {
+   "CC0": 1
+  },
+  "file": "blender-studio.zip",
+  "bytes": 11690578,
+  "sha256": "b33950836b890533419925eb3c1252a2270a8b283475f2c937c9ff901238f027",
+  "built": "2026-12-09",
+  "driveId": "1Uy086z-rmaECYt3wmBM9sP2lkSwFnxcN"
+ },
+ {
+  "id": "blender-studio-ccby",
+  "title": "Blender Studio 파일 (CC BY 4.0, 출처 표기 필요)",
+  "count": 3,
+  "licenses": {
+   "CC-BY-4.0": 3
+  },
+  "file": "blender-studio-ccby.zip",
+  "bytes": 814802959,
+  "sha256": "9c9c953ffe0ee4a14b32216336a154f83f8a82ea6c12682063185a5e6368c242",
+  "built": "2026-12-09",
+  "driveId": "17MGdTifSLM2tyKFsmbsecFzQ_8210sSA"
+ },
+ {
+  "id": "ccby-models",
+  "title": "CC BY 3D 모델 (출처 표기 필요)",
+  "count": 57,
+  "licenses": {
+   "CC-BY-4.0": 47,
+   "CC-BY-3.0": 10
+  },
+  "file": "ccby-models.zip",
+  "bytes": 232727055,
+  "sha256": "da26dab5f9939f48356947208f61a89bbfa3d80f08bd442e49617d8aab594547",
+  "built": "2026-12-09",
+  "driveId": "1-Q-JNWR7rqolchWMT-IeB13bdJmahsc1"
+ },
+ {
+  "id": "google-scanned-01",
+  "title": "Google Scanned Objects (CC BY 4.0, 출처 표기 필요) 01부",
+  "count": 125,
+  "licenses": {
+   "CC-BY-4.0": 125
+  },
+  "file": "google-scanned-01.zip",
+  "bytes": 1585039869,
+  "sha256": "b9c30523f8aa4962032280ba4285696e2acafff33ad04417d6b04eb2697215d5",
+  "built": "2026-12-09",
+  "driveId": "1h2zki_qZAHtE41L3PvdMqbSyXzrCfOZb"
+ },
+ {
+  "id": "google-scanned-02",
+  "title": "Google Scanned Objects (CC BY 4.0, 출처 표기 필요) 02부",
+  "count": 118,
+  "licenses": {
+   "CC-BY-4.0": 118
+  },
+  "file": "google-scanned-02.zip",
+  "bytes": 1548464765,
+  "sha256": "ddb563d34acdc0d1255c8979b213c7c867e5ab82ae7b808fd0d164af8825d500",
+  "built": "2026-12-09",
+  "driveId": "1iiCCAJ-lr0W8A2tgzxJ1YbjrMjOqUiuD"
+ },
+ {
+  "id": "google-scanned-03",
+  "title": "Google Scanned Objects (CC BY 4.0, 출처 표기 필요) 03부",
+  "count": 95,
+  "licenses": {
+   "CC-BY-4.0": 95
+  },
+  "file": "google-scanned-03.zip",
+  "bytes": 1215004082,
+  "sha256": "74344291970707637189b5640c12cebc917e7f2b643cede0d86a66601952ad9d",
+  "built": "2026-12-09",
+  "driveId": "1bn3nA5neF0iVmTfbtI18EEB784_APuxl"
+ },
+ {
+  "id": "kaykit",
+  "title": "KayKit 3D 모델 (CC0)",
+  "count": 764,
+  "licenses": {
+   "CC0": 764
+  },
+  "file": "kaykit.zip",
+  "bytes": 66588415,
+  "sha256": "ffc2f44a752fac60405ece749bb35f963362a93db2accdf11b91797a0a2ac761",
+  "built": "2026-12-09",
+  "driveId": "1ZGPrcsKBbAIH3Xws4HTxlIWnRK2XL1XZ"
+ },
+ {
+  "id": "kenney",
+  "title": "Kenney 3D 모델 (CC0)",
+  "count": 4702,
+  "licenses": {
+   "CC0": 4702
+  },
+  "file": "kenney.zip",
+  "bytes": 213242357,
+  "sha256": "9398fe0ddc2c08ed57f4d878955a26977013dd9edede06593dace93901b7ab87",
+  "built": "2026-12-09",
+  "driveId": "1_cgtl2wW1ruKJCJGfSD46cMkl5X6xwtb"
+ },
+ {
+  "id": "khronos",
+  "title": "Khronos glTF 샘플 (CC0)",
+  "count": 44,
+  "licenses": {
+   "CC0": 44
+  },
+  "file": "khronos.zip",
+  "bytes": 236309361,
+  "sha256": "361e3cab39750e77e5bb871204b57e4976a9a2b4a3a90bce3825ba553bc95052",
+  "built": "2026-12-09",
+  "driveId": "1RHG9F06ZNejTtCqKTTrFH46FdLPxX1Ir"
+ },
+ {
+  "id": "motion-kit",
+  "title": "CONNECT AI LAB 브랜드 모션 키트 (Remotion 컴포넌트, MIT)",
+  "count": 25,
+  "licenses": {
+   "MIT (CONNECT AI LAB own work)": 25
+  },
+  "file": "motion-kit.zip",
+  "bytes": 329296,
+  "sha256": "4d15667d0846de997d8a7034ffd53e2f060b2f4ac2012152744c384e6e03875f",
+  "built": "2026-12-09",
+  "driveId": "1swUm0QpGm5AU_laOiB_5y0HlSaIoVQyl"
+ },
+ {
+  "id": "nasa",
+  "title": "NASA 3D 모델 (NASA 미디어 이용 지침)",
+  "count": 295,
+  "licenses": {
+   "PD-NASA": 295
+  },
+  "file": "nasa.zip",
+  "bytes": 1686688730,
+  "sha256": "697a259ad25ed00701f04bca83c023f69dea12d4ca70958c1fda906f4730a6c2",
+  "built": "2026-12-09",
+  "driveId": "1ocaSEdGzFwzNNAmBCK3FafCNsE0Nlu0a"
+ },
+ {
+  "id": "polyhaven-hdri-01",
+  "title": "Poly Haven HDRI 환경광 (CC0) 01부",
+  "count": 75,
+  "licenses": {
+   "CC0": 75
+  },
+  "file": "polyhaven-hdri-01.zip",
+  "bytes": 1881093307,
+  "sha256": "8e3d62caac296b63ff6cdeae0ad472707c58818d71d9a17eaf30040fcc482ba0",
+  "built": "2026-12-09",
+  "driveId": "17gxioVqlJGrp0wjcK-tWvvrlmmqRld-n"
+ },
+ {
+  "id": "polyhaven-hdri-02",
+  "title": "Poly Haven HDRI 환경광 (CC0) 02부",
+  "count": 76,
+  "licenses": {
+   "CC0": 76
+  },
+  "file": "polyhaven-hdri-02.zip",
+  "bytes": 1886784931,
+  "sha256": "00939df3aca68ab476241f9a67010dae55cef161039593379e6b97ad40c1871a",
+  "built": "2026-12-09",
+  "driveId": "1A6V-Fa7i6fKQ5iftGd36U3sXaAqRO41_"
+ },
+ {
+  "id": "polyhaven-hdri-03",
+  "title": "Poly Haven HDRI 환경광 (CC0) 03부",
+  "count": 59,
+  "licenses": {
+   "CC0": 59
+  },
+  "file": "polyhaven-hdri-03.zip",
+  "bytes": 1490897050,
+  "sha256": "bc4c58fb67bee361777bf66e2c9377494740c9ea5fe9546e1f85709a0df005de",
+  "built": "2026-12-09",
+  "driveId": "1811-ctAgFU3HP21Gk-r2U-hIcvZistim"
+ },
+ {
+  "id": "polyhaven-models-01",
+  "title": "Poly Haven 3D 모델 (CC0) 01부",
+  "count": 164,
+  "licenses": {
+   "CC0": 164
+  },
+  "file": "polyhaven-models-01.zip",
+  "bytes": 1559933286,
+  "sha256": "68e3df733526d76ee8b2e04823316f95ac87fa1278f36b837a243f9cfbf9a83f",
+  "built": "2026-12-09",
+  "driveId": "1MVF1iL4vQHH6MTKCCDjyLJPnIf-mqFFF"
+ },
+ {
+  "id": "polyhaven-models-02",
+  "title": "Poly Haven 3D 모델 (CC0) 02부",
+  "count": 128,
+  "licenses": {
+   "CC0": 128
+  },
+  "file": "polyhaven-models-02.zip",
+  "bytes": 1986277114,
+  "sha256": "a6329f93cbbe0145fd34a530cf43f0e6d8602674197ba16efa6ec49263460733",
+  "built": "2026-12-09",
+  "driveId": "13g82r5EAU_XOdzbVEQoufll4nJb4l4Lp"
+ },
+ {
+  "id": "polyhaven-models-03",
+  "title": "Poly Haven 3D 모델 (CC0) 03부",
+  "count": 194,
+  "licenses": {
+   "CC0": 194
+  },
+  "file": "polyhaven-models-03.zip",
+  "bytes": 1994105151,
+  "sha256": "49d7f79450e1c5bc89d16d4680a3bd5742e7e7f9e228aa89c2fadabb9dc364b9",
+  "built": "2026-12-09",
+  "driveId": "184FKLPwKbypFdVEK4cp3TmTWXwOIwC88"
+ },
+ {
+  "id": "polyhaven-models-04",
+  "title": "Poly Haven 3D 모델 (CC0) 04부",
+  "count": 32,
+  "licenses": {
+   "CC0": 32
+  },
+  "file": "polyhaven-models-04.zip",
+  "bytes": 280715379,
+  "sha256": "394aa39e5823dbc6c6d1c08d017a4caa453f064196d221056bcd1bec707a43ec",
+  "built": "2026-12-09",
+  "driveId": "19yTkTUM-v-MCxOWe71nxYRONwHjS4QE9"
+ },
+ {
+  "id": "polyhaven-tex-01",
+  "title": "Poly Haven 재질 (CC0) 01부",
+  "count": 119,
+  "licenses": {
+   "CC0": 119
+  },
+  "file": "polyhaven-tex-01.zip",
+  "bytes": 1599427229,
+  "sha256": "7c91428c982b88ee8d08d463aea08df152db742411563ced06199b84292e4b18",
+  "built": "2026-12-09",
+  "driveId": "11ayB2MJO2hESSJM4H7rK5HWuJMrxrD_-"
+ },
+ {
+  "id": "polyhaven-tex-02",
+  "title": "Poly Haven 재질 (CC0) 02부",
+  "count": 97,
+  "licenses": {
+   "CC0": 97
+  },
+  "file": "polyhaven-tex-02.zip",
+  "bytes": 1378358574,
+  "sha256": "822437246d516acf78da704c45d851a3d0ab0712f5b3caf2e96a3772d5b17ccf",
+  "built": "2026-12-09",
+  "driveId": "1up9AVKmecXTVCgPeWOmPUzqv_sS7ukyl"
+ },
+ {
+  "id": "polypizza-cc0",
+  "title": "Poly Pizza 3D 모델 (CC0)",
+  "count": 224,
+  "licenses": {
+   "CC0": 224
+  },
+  "file": "polypizza-cc0.zip",
+  "bytes": 13433023,
+  "sha256": "fdf7aff2c228bfaed450833df16e336e92d0d64e4ab28fd0b31440154aeb967e",
+  "built": "2026-12-09",
+  "driveId": "1NpUiE5JdjeFIwWyltJuehZ4EfQrxFpqV"
+ },
+ {
+  "id": "polypizza-ccby",
+  "title": "Poly Pizza 3D 모델 (CC BY 3.0, 출처 표기 필요)",
+  "count": 2621,
+  "licenses": {
+   "CC-BY-3.0": 2621
+  },
+  "file": "polypizza-ccby.zip",
+  "bytes": 1138536613,
+  "sha256": "12478dbd11dad7502bbd8a62a75785aeea68677fc164852a6bc6b9942e1a2a45",
+  "built": "2026-12-09",
+  "driveId": "1QJBoxuJpYfH0RzvtdueT2e1Dgc-81kbx"
+ },
+ {
+  "id": "quaternius",
+  "title": "Quaternius 3D 모델 (CC0)",
+  "count": 1364,
+  "licenses": {
+   "CC0": 1364
+  },
+  "file": "quaternius.zip",
+  "bytes": 321291233,
+  "sha256": "4808d57bd7338a30453725d6bbf08ec4149671feb2b2c0db2dd0b81e3b1ea04a",
+  "built": "2026-12-09",
+  "driveId": "1NxpiyhTruRjyTn2NQoDiKfkOEr6a5-rK"
+ },
+ {
+  "id": "scenario-01",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 01부",
+  "count": 121,
+  "licenses": {
+   "CC-BY-4.0": 121
+  },
+  "file": "scenario-01.zip",
+  "bytes": 1871584105,
+  "sha256": "c355d7b07abaa55bcd655fca64646d2760ce971d04ec84c17f9e47993942bdab",
+  "built": "2026-12-09",
+  "driveId": "16yJhQsOaXw6xRDEyFvFRet6q702MpXFM"
+ },
+ {
+  "id": "scenario-02",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 02부",
+  "count": 55,
+  "licenses": {
+   "CC-BY-4.0": 55
+  },
+  "file": "scenario-02.zip",
+  "bytes": 1749520710,
+  "sha256": "82c9167d0b891770c5455a9ee12ecad39e0e04c9dcb90c04e8953e60ce23324f",
+  "built": "2026-12-09",
+  "driveId": "1cwxCX3nPF9Qcrcr2EhtUn7-ZxsBlrQ-2"
+ },
+ {
+  "id": "scenario-03",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 03부",
+  "count": 69,
+  "licenses": {
+   "CC-BY-4.0": 69
+  },
+  "file": "scenario-03.zip",
+  "bytes": 1698021908,
+  "sha256": "9d4b11eafc9e5d956237dbc5b5aa95d79c5ac1637113d461f0bbd150fbfede60",
+  "built": "2026-12-09",
+  "driveId": "1OqPucrz9-rHKwjp6HAWF2CTI1wt4ARn7"
+ },
+ {
+  "id": "scenario-04",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 04부",
+  "count": 75,
+  "licenses": {
+   "CC-BY-4.0": 75
+  },
+  "file": "scenario-04.zip",
+  "bytes": 1758502741,
+  "sha256": "a4d85c1164fbac980de1b929ce5216fcfb557f53cd6b59281e25bdf27cac47e0",
+  "built": "2026-12-09",
+  "driveId": "1GfQZV0b4KiJgSWXNMoMxaZ-dIBj5_Ran"
+ },
+ {
+  "id": "scenario-05",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 05부",
+  "count": 62,
+  "licenses": {
+   "CC-BY-4.0": 62
+  },
+  "file": "scenario-05.zip",
+  "bytes": 1496103021,
+  "sha256": "164d5408158bb7adea5a4f7988f15dc3c1b196d85c1070677a3a692514e5eabe",
+  "built": "2026-12-09",
+  "driveId": "18R3g2fMxM2BRbcURKH50681fb4hlmh_j"
+ },
+ {
+  "id": "scenario-06",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 06부",
+  "count": 57,
+  "licenses": {
+   "CC-BY-4.0": 57
+  },
+  "file": "scenario-06.zip",
+  "bytes": 1719483438,
+  "sha256": "ea06349b8d672e177f63fd0c15c1625e093cb93b8aefadc29da0c6e11ff2b47c",
+  "built": "2026-12-09",
+  "driveId": "1BlnP0oUvs_40Fe6pbl6iezdyBndMhWN-"
+ },
+ {
+  "id": "scenario-07",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 07부",
+  "count": 53,
+  "licenses": {
+   "CC-BY-4.0": 53
+  },
+  "file": "scenario-07.zip",
+  "bytes": 1706640052,
+  "sha256": "54aacd947c10e64885acab57e88ee30f7f12b4caf930f03790d42f22a8aa331b",
+  "built": "2026-12-09",
+  "driveId": "1MhtqP6xUN2N_xj5WZmPjW6GFdjWgM61R"
+ },
+ {
+  "id": "scenario-08",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 08부",
+  "count": 52,
+  "licenses": {
+   "CC-BY-4.0": 52
+  },
+  "file": "scenario-08.zip",
+  "bytes": 1899415872,
+  "sha256": "850bb9bb06d79d203095e5c2b45dcb895bd3055533d228283ca639d10fd3d685",
+  "built": "2026-12-09",
+  "driveId": "1s6nU4VWVcxWXVeYhsB9TJppWlexQcwi2"
+ },
+ {
+  "id": "scenario-09",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 09부",
+  "count": 76,
+  "licenses": {
+   "CC-BY-4.0": 76
+  },
+  "file": "scenario-09.zip",
+  "bytes": 1747035932,
+  "sha256": "464f8d8949969a8a0cab1d0b9e19cfe954331f186ad1f13f243ade756edc33a4",
+  "built": "2026-12-09",
+  "driveId": "17ygDAZYyp0hqGe4qW8li14wAMoVKr-RR"
+ },
+ {
+  "id": "scenario-10",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 10부",
+  "count": 72,
+  "licenses": {
+   "CC-BY-4.0": 72
+  },
+  "file": "scenario-10.zip",
+  "bytes": 1743184395,
+  "sha256": "7e9067b80546bac2df2836908cc7ed6e1130f432dde5ccf56ace55efa8ec5a98",
+  "built": "2026-12-09",
+  "driveId": "1PoBZErRT36RrkkvMmdEhGL29isyAPK8w"
+ },
+ {
+  "id": "scenario-11",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 11부",
+  "count": 49,
+  "licenses": {
+   "CC-BY-4.0": 49
+  },
+  "file": "scenario-11.zip",
+  "bytes": 1653089376,
+  "sha256": "0824ef0862429b81873ceeb7ef6227e01baf55983fe18855e800043e238f6874",
+  "built": "2026-12-09",
+  "driveId": "1bcRQIPgDUpnxLrlHSmqZ0s1c_7c3KkkS"
+ },
+ {
+  "id": "scenario-12",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 12부",
+  "count": 64,
+  "licenses": {
+   "CC-BY-4.0": 64
+  },
+  "file": "scenario-12.zip",
+  "bytes": 1634076216,
+  "sha256": "bb6ae10d41c7be76e11ab3a1b3309352af2983645b4faabc8d41dd542915e054",
+  "built": "2026-12-09",
+  "driveId": "1Ppgu5ZjRhHRPEU0sK6y1IMn7E2AQ-6Af"
+ },
+ {
+  "id": "scenario-13",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 13부",
+  "count": 64,
+  "licenses": {
+   "CC-BY-4.0": 64
+  },
+  "file": "scenario-13.zip",
+  "bytes": 1838434242,
+  "sha256": "80fd11533c4d970d6932bf1ca3b36b1d9a12b613cf55016bb592bb53a71f0608",
+  "built": "2026-12-09",
+  "driveId": "10mN-64pqNAAwcv_WDoxJNfFElc0OvYqi"
+ },
+ {
+  "id": "scenario-14",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 14부",
+  "count": 70,
+  "licenses": {
+   "CC-BY-4.0": 70
+  },
+  "file": "scenario-14.zip",
+  "bytes": 1607644323,
+  "sha256": "0a56dbc00c160da52bf080a1c0892c5eabe57cb89a43645119024d99924234c0",
+  "built": "2026-12-09",
+  "driveId": "1FK0N0vwA5RpMaRnVALVI1Z-up57CRYFq"
+ },
+ {
+  "id": "scenario-15",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 15부",
+  "count": 68,
+  "licenses": {
+   "CC-BY-4.0": 68
+  },
+  "file": "scenario-15.zip",
+  "bytes": 1698727261,
+  "sha256": "1c2e693d2ae2a0b26ffdb0b0aae6f60371ba94351e692cf8d74aa7832dd18b16",
+  "built": "2026-12-09",
+  "driveId": "14VXQHHJu2EiuLtIfS04GH2pU3mXo4AWt"
+ },
+ {
+  "id": "scenario-16",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 16부",
+  "count": 64,
+  "licenses": {
+   "CC-BY-4.0": 64
+  },
+  "file": "scenario-16.zip",
+  "bytes": 1787050344,
+  "sha256": "7991e8f627fbd599fd2c6996bc3a8f0e012f27d898a74fa7512f0f75d1c552c5",
+  "built": "2026-12-09",
+  "driveId": "13QLRgiMHWQC5Vusm093Jf7rV5o662Uyh"
+ },
+ {
+  "id": "scenario-17",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 17부",
+  "count": 58,
+  "licenses": {
+   "CC-BY-4.0": 58
+  },
+  "file": "scenario-17.zip",
+  "bytes": 1629354065,
+  "sha256": "21ce53f0980247da0a580b6a76adcc626b17a38b7c9cb8320a4241a60c20d107",
+  "built": "2026-12-09",
+  "driveId": "1bRfKLYjrNoqGSefjwAIqMR-X4MfKUn-9"
+ },
+ {
+  "id": "scenario-18",
+  "title": "Scenario 3D 모음 (CC BY 4.0, 출처 표기 필요) 18부",
+  "count": 23,
+  "licenses": {
+   "CC-BY-4.0": 23
+  },
+  "file": "scenario-18.zip",
+  "bytes": 629545122,
+  "sha256": "2a97cdd26586015b1e12bba487b5c227b806ce3b2647113a708f2a018e80c726",
+  "built": "2026-12-09",
+  "driveId": "1ELAHSbKOFuiorSHiA4vRaDYGHTf9ymHI"
+ },
+ {
+  "id": "smithsonian",
+  "title": "Smithsonian 스캔 모델 (CC0)",
+  "count": 606,
+  "licenses": {
+   "CC0": 606
+  },
+  "file": "smithsonian.zip",
+  "bytes": 1069235227,
+  "sha256": "75445e94aad7663acb50dff95b49f5b210374508ea1a869572eca1369a1569a2",
+  "built": "2026-12-09",
+  "driveId": "17IYaxDgu0YGNeImyAvUSqajUkEsRSMGO"
+ },
+ {
+  "id": "style-gallery",
+  "title": "제이 스타일 갤러리: 코드로 만든 예제 영상과 프롬프트 (CONNECT AI LAB, MIT)",
+  "count": 136,
+  "licenses": {
+   "MIT (CONNECT AI LAB own work)": 136
+  },
+  "file": "style-gallery.zip",
+  "bytes": 576562778,
+  "sha256": "8040d5346d75dbd70b379a0853634ee11b085c5012ff654b70a07b2614950635",
+  "built": "2026-12-09",
+  "driveId": "1ALpQT2VI3Efe-INeZvfT7mo1DXFCin5e"
+ }
+]

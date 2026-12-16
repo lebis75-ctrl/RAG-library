@@ -1,0 +1,219 @@
+[
+ {
+  "q": "금색 로고가 검은 거울 바닥 위에서 천천히 도는 고급스러운 오프닝",
+  "want": [
+   "L7:example/01-logo-film",
+   "L5:three/object/wordmark",
+   "L5:three/object/floor-mirror",
+   "L5:three/object/monogram",
+   "L5:three/object/text3d-letters"
+  ]
+ },
+ {
+  "q": "빵집 할인 카드뉴스 인스타 캐러셀",
+  "want": [
+   "L8:recipe/card/shop-promo",
+   "L8:practice/4"
+  ]
+ },
+ {
+  "q": "구독자 1000명 달성 축하 카드",
+  "want": [
+   "L8:recipe/card/milestone",
+   "L8:practice/1"
+  ]
+ },
+ {
+  "q": "지루한 발표 슬라이드가 멋지게 바뀌는 오프닝",
+  "want": [
+   "L8:recipe/deck/boring-to-wow",
+   "L8:practice/21",
+   "L8:community/x01"
+  ]
+ },
+ {
+  "q": "에스프레소 머신 분해도 3D",
+  "want": [
+   "L9:example/coffee",
+   "L9:practice/6",
+   "L5:example/07-teardown"
+  ]
+ },
+ {
+  "q": "기계를 부품으로 분해해서 보여주는 웹 페이지",
+  "want": [
+   "L5:example/07-teardown",
+   "L9:example/turbine",
+   "L9:example/coffee",
+   "L9:practice/10",
+   "L9:example/camera",
+   "L9:example/v3-web",
+   "L9:example/v3-arc2"
+  ]
+ },
+ {
+  "q": "비 오는 밤 미니어처 가게",
+  "want": [
+   "L7:example/02-night-shop"
+  ]
+ },
+ {
+  "q": "내 영상 위에 숫자가 올라가는 카운터 그래픽",
+  "want": [
+   "L2:kit/counter",
+   "L2:hyperframes/ring-count"
+  ]
+ },
+ {
+  "q": "월별 매출 막대 순위 레이스",
+  "want": [
+   "L8:recipe/data/bar-race",
+   "L8:practice/13"
+  ]
+ },
+ {
+  "q": "카페 TV 메뉴판",
+  "want": [
+   "L8:recipe/signage/menu-board",
+   "L8:practice/14"
+  ]
+ },
+ {
+  "q": "로고 글자가 떨어져서 튕기는 물리",
+  "want": [
+   "L5:example/06-physics",
+   "L6:textbook/7",
+   "L6:textbook/1"
+  ]
+ },
+ {
+  "q": "회중시계 제품 영상 받침대 위",
+  "want": [
+   "L7:example/04-pocket-watch"
+  ]
+ },
+ {
+  "q": "네온 간판 글자가 하나씩 켜지는",
+  "want": [
+   "L5:example/03-neon-text"
+  ]
+ },
+ {
+  "q": "노을 지는 바다 위를 날아가는 카메라",
+  "want": [
+   "L5:example/14-deep-ocean",
+   "L6:textbook/10"
+  ]
+ },
+ {
+  "q": "우리 캐릭터가 걸어 나와서 말하는 영상",
+  "want": [
+   "L8:recipe/character/mascot",
+   "L8:practice/25"
+  ]
+ },
+ {
+  "q": "스크롤하면 3D 제품이 돌아가는 랜딩 페이지",
+  "want": [
+   "L5:example/08-scroll-site",
+   "L8:recipe/landing/product-launch",
+   "L8:practice/18",
+   "L5:example/21-landing-hero"
+  ]
+ },
+ {
+  "q": "before and after comparison card for my results",
+  "want": [
+   "L8:recipe/card/before-after",
+   "L8:practice/5"
+  ]
+ },
+ {
+  "q": "gold fractal title background for a lecture",
+  "want": [
+   "L7:example/03-gold-fractal"
+  ]
+ },
+ {
+  "q": "particles swirling galaxy",
+  "want": [
+   "L5:example/05-particles",
+   "L5:example/15-attractor-particles",
+   "L5:example/04-shader-worlds"
+  ]
+ },
+ {
+  "q": "glass product with rainbow light",
+  "want": [
+   "L5:example/02-glass-materials",
+   "L5:three/material/glass",
+   "L7:material/glass"
+  ]
+ },
+ {
+  "q": "단계별 과정 도식 노션용",
+  "want": [
+   "L8:recipe/docs/flow-diagram",
+   "L8:practice/9"
+  ]
+ },
+ {
+  "q": "AI 회사 조직도",
+  "want": [
+   "L8:recipe/docs/org-chart",
+   "L8:practice/11"
+  ]
+ },
+ {
+  "q": "작은 섬 마을 풍차가 도는 미니어처",
+  "want": [
+   "L5:example/01-miniature-world",
+   "L5:example/18-hex-island"
+  ]
+ },
+ {
+  "q": "로봇 부품 파일",
+  "want": [
+   "L9:example/robot",
+   "L9:practice/7"
+  ]
+ },
+ {
+  "q": "퀴즈 게임 폰에서",
+  "want": [
+   "L8:recipe/game/quiz",
+   "L8:practice/26"
+  ]
+ },
+ {
+  "q": "사진 몇 장으로 세로 릴스",
+  "want": [
+   "L8:recipe/photo/story-reel",
+   "L8:practice/23"
+  ]
+ },
+ {
+  "q": "향수 광고 유리병 대리석 받침",
+  "want": [
+   "L6:textbook/4"
+  ]
+ },
+ {
+  "q": "블랙홀 음악",
+  "want": [
+   "L5:example/27-black-hole-music"
+  ]
+ },
+ {
+  "q": "talking head video steps graphic next to my face",
+  "want": [
+   "L2:kit/steps"
+  ]
+ },
+ {
+  "q": "숙제 물리 적용 3D 영상",
+  "want": [
+   "L6:assignment"
+  ]
+ }
+]
